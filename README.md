@@ -1,23 +1,25 @@
 <div align="center">
 
-**English** &nbsp;|&nbsp; [**Türkçe**](README.tr.md)
+[**English**](#english) &nbsp;|&nbsp; [**Türkçe**](#türkçe)
+
+<a href="https://utkukose.github.io/research-before-the-new-year/"><img src="docs/images/celebration.gif" width="920" alt="Midnight in the town square: fireworks, a lit tree and friends in party hats under the words Happy New Year 2027"></a>
 
 # Research Before the New Year
 
-### A Pixel RPG About Finishing the Research and Still Reaching the Countdown
+### 🎆 Happy New Year 2027! &nbsp;·&nbsp; Mutlu Yıllar! 🎆
 
-Browser game · about 20 to 40 minutes · ten languages · phone, tablet and computer
+¡Feliz Año Nuevo! · Bonne année ! · Frohes neues Jahr! · Buon anno! · 新年快乐！ · С Новым годом! · नया साल मुबारक! · 明けましておめでとう！
 
-<a href="https://utkukose.github.io/research-before-the-new-year/"><img src="https://img.shields.io/badge/Play%20the%20game-utkukose.github.io-C22F3B?style=for-the-badge&labelColor=16352C" height="44" alt="Play the game"></a>
+<a href="https://utkukose.github.io/research-before-the-new-year/"><img src="https://img.shields.io/badge/%F0%9F%8E%84%20Play%20the%20game-in%20your%20language-C22F3B?style=for-the-badge&labelColor=16352C" height="44" alt="Play the game in your language"></a>
+&nbsp;
+<a href="https://utkukose.github.io/research-before-the-new-year/?lang=tr"><img src="https://img.shields.io/badge/%F0%9F%8E%84%20Oyunu%20a%C3%A7-T%C3%BCrk%C3%A7e-C22F3B?style=for-the-badge&labelColor=16352C" height="44" alt="Oyunu Türkçe açınız"></a>
 
-[![First version](https://img.shields.io/badge/First%20version-December%202026-566A73)](#)
+[![First version](https://img.shields.io/badge/First%20version-December%202026-566A73)](#english)
 [![Format](https://img.shields.io/badge/Format-Pixel%20RPG%20in%20the%20browser-1F5F8B)](#playing-the-game)
 [![Languages](https://img.shields.io/badge/Languages-10-0E7A78)](#languages)
 [![Leaderboard](https://img.shields.io/badge/Leaderboard-Real%20players%20and%20fictional%20rivals-0E7A78)](#leaderboard-and-visitors)
 [![Content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-555555)](LICENSE-CONTENT)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-555555)](LICENSE)
-
-**First version: December 2026.**
 
 **Prof. Dr. Utku Kose**<br>
 Full Professor, Department of Computer Engineering, Süleyman Demirel University, Isparta, Türkiye<br>
@@ -36,9 +38,13 @@ IEEE Senior Member · ACM Professional Member
 
 ---
 
-<p align="center">
-<a href="https://utkukose.github.io/research-before-the-new-year/"><img src="docs/images/title.png" width="920" alt="Title screen: a snowy town square at night with a band on stage, a decorated tree and people in party hats"></a>
-</p>
+# English
+
+*This game is a small New Year gift to everyone who still says "just one more paragraph" in the last week of December. May 2027 bring good health, kind reviewers, data that behave and many evenings with the people you love.* 🎁
+
+**First version: December 2026.** A pixel role-playing game for the browser, about 20 to 40 minutes long, in ten languages, for phones, tablets and computers.
+
+**Keywords:** pixel art, role-playing game, browser game, HTML5 game, New Year, research, academia, work-life balance, multilingual game, leaderboard
 
 ## About
 
@@ -54,7 +60,9 @@ The message of the game is simple: Research matters and has to be done, but ther
 
 The town has four areas: The neighbourhood, the campus, the square and the lake. Many doors lead to another place, such as the laboratory, the library, the lecture hall or the café. Twelve people live their own day there. Some are students, some are professors, some are neighbours, and each of them is persuaded in a different way. The player travels by bus, bicycle, taxi, car or on foot, and the weather does not stay the same every day.
 
-Some work is a small game of skill, and unexpected news may arrive during the day. A small business can be run next to the research. It pays, but it strains the time. Money is only one of the gains: Ideas, data, reputation, joy and friendship count as well. Oscar the toy poodle and Minnoş the three-legged cat also live in the town.
+Some work is a small game of skill, and unexpected news may arrive during the day. A small business can be run next to the research. It pays, but it strains the time. Money is only one of the gains: Ideas, data, reputation, joy and friendship count as well.
+
+The game also has guest stars from real life. Gamze, the wife of the author, walks Oscar the toy poodle by the lake and in the square, and she can be invited to the celebration. Minnoş the three-legged cat lives in the town as well.
 
 This page does not give away how the game is solved, and neither does the guide inside the game. Discovering it is part of the play.
 
@@ -65,7 +73,7 @@ This page does not give away how the game is solved, and neither does the guide 
 
 ## Playing the game
 
-The game opens in any current browser at [utkukose.github.io/research-before-the-new-year](https://utkukose.github.io/research-before-the-new-year/). It needs no installation and no account. Progress is saved in the browser of the device, so a game can be continued later.
+The game opens in any current browser at [utkukose.github.io/research-before-the-new-year](https://utkukose.github.io/research-before-the-new-year/) and through the short address [www.utkukose.com/newyear](https://www.utkukose.com/newyear). It needs no installation and no account. Progress is saved in the browser of the device, so a game can be continued later.
 
 **Tutorial.** A one-minute tutorial explains walking, talking, the phone and the map on the real screen of the game. It starts by itself in the first game, it can be skipped, and it can be opened again from the title screen. The clock waits while it runs.
 
@@ -89,13 +97,19 @@ The leaderboard shows two groups. Numbered names are real players who chose to s
 
 <p align="center"><img src="docs/images/phone-play.png" width="820" alt="Three phone screens: a mini-game with charts, the leaderboard with fictional rivals and the result screen"></p>
 
-GitHub Pages can show the game but cannot store scores. The scores of real players and the visitor counter therefore use one small file, [`server/api.php`](server/api.php), on the web space of the author. The game reaches it from any address. When it cannot be reached, everything else still works and the scores stay on the device.
+GitHub Pages can show the game but cannot store scores. The scores of real players and the visitor counter therefore use one small file, [`server/api.php`](server/api.php), on the web space of the author. When it cannot be reached, everything else still works and the scores stay on the device. Scores are calculated in the browser of the player, so the leaderboard is meant for fun and not as proof.
 
-To run a separate leaderboard, upload `server/api.php` to a web space with PHP 7.2 or later, write its address into `API` at the top of `build.py` and build the game. The file creates its own `data` folder and needs no database. Opening its address in a browser shows whether it works. The small `server/index.html` can be placed next to it. It forwards visitors to the game, so the folder also serves as a short address.
+To run a separate leaderboard, write the address of the new game page into `ORIGINS` at the top of `server/api.php` and upload the file to a web space with PHP 7.2 or later. Then write its address into `API` at the top of `build.py` and build the game. The file creates its own `data` folder and needs no database. Opening its address in a browser shows whether it works. The small `server/index.html` can be placed next to it. It forwards visitors to the game, so the folder also serves as a short address.
 
 ## Languages
 
-The game is available in Turkish, English, Spanish, French, German, Italian, Chinese, Russian, Hindi and Japanese. It opens in the language of the browser, and the language can be changed at any time. A link can also choose it, for example with `?lang=en` or `?lang=ja` at the end of the address.
+The game is available in English, Turkish, Spanish, French, German, Italian, Chinese, Russian, Hindi and Japanese. It opens in the language of the browser, and in English when that language is not available. The language can be changed at any time. A link can also choose it, for example with `?lang=en` or `?lang=ja` at the end of the address.
+
+## Privacy and security
+
+The game has no accounts, no advertising, no cookies and no content from third parties. Saved games stay in the browser. When the page opens, it sends the country that is estimated from the time zone or the language of the browser, so that visits can be counted. A score is sent only when the player presses Send, together with the chosen name, country, level and character. IP addresses are not stored. To limit abuse, the score file keeps a one-way mark that is derived from the address, changes every day and is discarded with the first request of the next day.
+
+A content security policy lets the page run only its own script and connect only to the site that keeps the scores. The score file accepts writes only from the pages listed in `ORIGINS`, checks every value, removes markup from names, signs each session and limits the number of requests. Its data folder cannot be opened from outside. The single-file version of the game sends nothing at all. Security problems can be reported to [utkukose@gmail.com](mailto:utkukose@gmail.com).
 
 ## Building the game
 
@@ -110,8 +124,6 @@ python3 build.py
 
 Node.js 18 or later is also needed. The script writes `index.html` for GitHub Pages, a single HTML file that also works offline and a folder for a web space with PHP. The last two are written to `dist`.
 
-## Repository structure
-
 ```text
 research-before-the-new-year/
 ├── index.html               The game, as served by GitHub Pages
@@ -122,15 +134,11 @@ research-before-the-new-year/
 ├── server/                  api.php for the leaderboard, index.html as a short address
 ├── assets/                  Icons, preview picture and web app manifest
 ├── vendor/                  Fonts and flags with their licenses
-├── docs/images/             Screenshots used on this page
+├── docs/images/             Pictures used on this page
 ├── CITATION.cff
 ├── LICENSE                  MIT, for the code
 └── LICENSE-CONTENT          CC BY 4.0, for the texts and images
 ```
-
-## Privacy
-
-The game has no accounts, no advertising and no cookies. Saved games stay in the browser. When the page opens, it sends the country that is estimated from the time zone of the browser, so that visits can be counted. A score is sent only when the player presses Send, together with the chosen name, country, level and character. IP addresses and other personal data are not stored.
 
 ## Citation
 
@@ -148,18 +156,134 @@ The code is released under the [MIT License](LICENSE). The texts, the pictures a
 
 This game was developed through human-AI collaboration. Human intellectual knowledge and expertise are the fundamental starting point of the game. The author guides and supervises every stage of its development. The final version is presented only after the author's review and approval.
 
+## Acknowledgments
+
+Thanks are due to everyone who waits with dinner while one more paragraph is being written, and to Gamze, Oscar and Minnoş, who play themselves in the game. Thanks are also due to the designers of Jersey 10, Handjet and Fusion Pixel and to Mark James for the flag icons.
+
+[Back to the top](#research-before-the-new-year)
+
+---
+
+# Türkçe
+
+*Bu oyun, aralık ayının son haftasında hâlâ "bir paragraf daha" diyen herkes için hazırlanmış küçük bir yeni yıl hediyesidir. 2027 yılının sağlık, anlayışlı hakemler, uslu duran veriler ve sevdiklerinizle geçecek bol bol akşam getirmesi dileğiyle.* 🎁
+
+**İlk sürüm: Aralık 2026.** Tarayıcıda açılan, yaklaşık 20-40 dakika süren, on dilde oynanan bir piksel rol yapma oyunudur. Telefonda, tablette ve bilgisayarda çalışmaktadır.
+
+**Anahtar kelimeler:** piksel oyun, rol yapma oyunu, tarayıcı oyunu, yeni yıl, yılbaşı, araştırma, akademi, iş-yaşam dengesi, çok dilli oyun, skor tablosu
+
+## Oyun hakkında
+
+Takvim 27 Aralık sabahını gösterir. Masada yarım kalan araştırmalar, dışarıda ise bekleyen koca bir dünya vardır. Oyuncu kendi karakterini tasarlar, araştırma görevleri üzerinde çalışır, meslektaşlarından yardım ister ve insanları kutlamaya katılmaya ikna eder. Amacı, 31 Aralık gecesi saat on ikiyi vurmadan kasaba meydanındaki ağacın altında, ailesinin ve dostlarının yanında olmaktır. Zamanında yetişemeyen oyuncu oyunu kaybeder.
+
+Oyunun mesajı yalındır: Araştırma önemlidir ve yapılmalıdır, ama araştırmanın dışında da gerçek bir dünya olmalıdır ve orada bekleyen insanlar vardır. Bu nedenle yüksek bir puan için yalnızca görevleri bitirmek yetmez.
+
+<p align="center"><img src="docs/images/square-tr.png" width="820" alt="30 Aralık akşamı meydan: Işıklı ağaç, buz pisti ve gezinen insanlar"></p>
+
+*30 Aralık akşamı meydan.* Günler ilerledikçe kasaba ışıklarla dolmaktadır. Aynı sokak sabah, akşam ve gece başka görünür.
+
+## Oyuncuyu neler beklemektedir?
+
+Kasabada dört bölge vardır: Mahalle, kampüs, meydan ve göl. Birçok kapının ardında laboratuvar, kütüphane, amfi ya da kafe gibi ayrı bir mekân bulunmaktadır. Kasabada on iki kişi kendi gününü yaşar. Bu kişilerin bir bölümü öğrenci, bir bölümü öğretim üyesi, bir bölümü ise komşudur ve her biri başka bir yolla ikna olur. Oyuncu otobüsle, bisikletle, taksiyle, arabayla ya da yürüyerek yolculuk yapar. Hava da her gün aynı kalmaz.
+
+Bazı işler küçük birer beceri oyunudur. Gün içinde beklenmedik haberler de gelebilir. Araştırmanın yanında küçük bir iş kurmak da mümkündür. Bunun bir kazancı vardır, ama zamanı zorlar. Oyunda kazanılan tek şey para değildir: Fikir, veri, itibar, neşe ve dostluk da hesaba katılmaktadır.
+
+Oyunda gerçek hayattan konuk oyuncular da vardır. Yazarın eşi Gamze, toy poodle Oscar'ı göl kıyısında ve meydanda gezdirir ve kutlamaya davet edilebilir. Üç ayaklı kedi Minnoş da bu kasabada yaşar.
+
+Bu sayfa da oyunun içindeki rehber de oyunun nasıl çözüleceğini söylemez. Bunu keşfetmek oyunun bir parçasıdır.
+
+<p align="center">
+<img src="docs/images/campus-tr.png" width="410" alt="Karlı kampüste bisiklet sürüşü">
+<img src="docs/images/lake-tr.png" width="410" alt="Gün batımında donmuş gölün iskelesi">
+</p>
+
+## Oyunun oynanışı
+
+Oyun, güncel bir tarayıcıda [utkukose.github.io/research-before-the-new-year](https://utkukose.github.io/research-before-the-new-year/?lang=tr) adresinden ya da [www.utkukose.com/newyear](https://www.utkukose.com/newyear) kısa adresinden açılır. Kurulum ve üyelik gerekmez. İlerleme, cihazdaki tarayıcıya kaydedildiği için oyuna daha sonra devam edilebilir.
+
+**Alıştırma.** Bir dakikalık alıştırma yürümeyi, konuşmayı, telefonu ve haritayı oyunun kendi ekranında gösterir. İlk oyunda kendiliğinden başlar, istenirse atlanabilir ve başlık ekranından yeniden açılabilir. Alıştırma sürerken saat durur.
+
+**Oyun rehberi.** Başlık ekranında ve duraklatma menüsünde yer alan rehber üç bölümden oluşmaktadır: Oyunun amacı, oynanışı ve oyuncuyu bekleyenler.
+
+**Dokunmatik ekranlar.** Parmak sürüklendiğinde karakter yürür. Bir yere, kişiye ya da kapıya dokunulduğunda karakter oraya kendisi gider. Sağ altta beliren sarı düğme, yakında yapılabilecek eylemi gösterir.
+
+**Klavye ve fare.** Karakter ok tuşlarıyla ya da W A S D ile yürür, E tuşu ile etkileşime girer. Q telefonu, açık havada M haritayı, Esc ise menüyü açar. Fareyle tıklamak da yeterlidir.
+
+**iPhone.** Bağlantının Safari ya da başka bir tarayıcıda açılması gerekir. Oyun, Paylaş ve Ana Ekrana Ekle seçenekleriyle ana ekrana da eklenebilir. Sohbette gönderilen bir HTML dosyası iPhone'da yalnızca önizleme olarak açıldığı için dosya yerine bağlantının paylaşılması gerekir.
+
+<p align="center"><img src="docs/images/phone-start-tr.png" width="820" alt="Üç telefon ekranı: Karakter tasarımı, evde başlayan alıştırma ve kafedeki bir ikna konuşması"></p>
+
+## Zorluk, puan ve unvanlar
+
+Kolay, orta ve zor olmak üzere üç düzey vardır. Düzey değiştiğinde saatin hızı, gereken görev ve davetli sayısı, başlangıçtaki para ve puan çarpanı da değişmektedir. Puanı araştırma, insanlar, neşe ve hayat, itibar, varış saati, iş ve bunların arasındaki denge belirler. Tamamlanan her oyunun sonunda beş unvandan biri kazanılır.
+
+## Skor tablosu ve ziyaretçiler
+
+Skor tablosunda iki grup vardır. Numaralı isimler, puanını göndermeyi seçen gerçek oyunculardır. Kar tanesi taşıyan isimler ise Atıfya, Dipnot Adaları ve Kahve Krallığı gibi hayali ülkelerden gelen kurgusal rakiplerdir. Her düzeyde yedi rakip bulunmaktadır. Sonuç ekranında kimin geride kaldığı ve sırada kimin olduğu görünür.
+
+<p align="center"><img src="docs/images/phone-play-tr.png" width="820" alt="Üç telefon ekranı: Grafiklerle oynanan küçük oyun, hayali rakiplerin yer aldığı skor tablosu ve sonuç ekranı"></p>
+
+GitHub Pages oyunu gösterebilir, ancak skor saklayamaz. Bu nedenle gerçek oyuncuların skorları ve ziyaretçi sayacı için yazarın web alanındaki küçük bir dosya, [`server/api.php`](server/api.php) kullanılmaktadır. Dosyaya ulaşılamadığında oyunun geri kalanı çalışmaya devam eder ve skorlar cihazda tutulur. Puan, oyuncunun tarayıcısında hesaplandığı için skor tablosu bir kanıt değil, eğlence amacı taşımaktadır.
+
+Ayrı bir skor tablosu kurmak için yeni oyun sayfasının adresini `server/api.php` dosyasının başındaki `ORIGINS` satırına yazınız ve dosyayı PHP 7.2 ya da daha yeni bir sürüm çalıştıran bir web alanına yükleyiniz. Ardından dosyanın adresini `build.py` dosyasının başındaki `API` satırına yazınız ve oyunu yeniden üretiniz. Dosya kendi `data` klasörünü oluşturur ve veritabanı gerektirmez. Adresi tarayıcıda açıldığında çalışıp çalışmadığı görülür. Yanına küçük `server/index.html` dosyası da konabilir. Bu dosya ziyaretçileri oyuna yönlendirdiği için klasör aynı zamanda kısa bir adres olarak kullanılabilir.
+
+## Diller
+
+Oyun Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Çince, Rusça, Hintçe ve Japonca oynanabilmektedir. Tarayıcının diliyle açılır. O dil oyunda yoksa İngilizce başlar. Dil her zaman değiştirilebilir ve bağlantıyla da seçilebilir. Bunun için adresin sonuna örneğin `?lang=tr` ya da `?lang=en` yazılır.
+
+## Gizlilik ve güvenlik
+
+Oyunda üyelik, reklam, çerez ve üçüncü taraflardan gelen içerik yoktur. Kayıtlı oyunlar tarayıcıda kalır. Sayfa açıldığında, ziyaretlerin sayılabilmesi için tarayıcının saat diliminden ya da dilinden tahmin edilen ülke gönderilir. Skor yalnızca oyuncu Gönder düğmesine dokunduğunda, seçtiği ad, ülke, düzey ve karakterle birlikte gönderilir. IP adresleri saklanmaz. Kötüye kullanımı sınırlamak için adresten türetilen, geri çevrilemeyen ve her gün değişen bir işaret tutulur. Bu işaret, ertesi günün ilk isteğiyle birlikte silinmektedir.
+
+Sayfadaki içerik güvenlik politikası (Content Security Policy), yalnızca oyunun kendi kodunun çalışmasına ve yalnızca skorların tutulduğu siteyle bağlantı kurulmasına izin verir. Skor dosyası, `ORIGINS` satırındaki sayfalar dışında hiçbir sayfadan kayıt kabul etmez. Gelen her değeri denetler, isimlerdeki kod işaretlerini temizler, her oturumu imzalar ve istek sayısını sınırlar. Verilerin tutulduğu klasör dışarıdan açılamaz. Oyunun tek dosyalık sürümü ise hiçbir yere veri göndermez. Güvenlikle ilgili sorunlar [utkukose@gmail.com](mailto:utkukose@gmail.com) adresine bildirilebilir.
+
+## Oyunun üretilmesi
+
+Sayfa, herhangi bir çatı kullanılmadan yalın JavaScript ile yazılmıştır. Karakterler, binalar, simgeler, sesler ve müzik kod tarafından üretilmektedir. `build.py`, kaynak kodu, metinleri, yazı tiplerini ve bayrakları tek bir HTML sayfasında birleştirir.
+
+```bash
+git clone https://github.com/utkukose/research-before-the-new-year.git
+cd research-before-the-new-year
+pip install pillow fonttools brotli
+python3 build.py
+```
+
+Ayrıca Node.js 18 ya da daha yeni bir sürüm gerekir. Komut, GitHub Pages için `index.html` dosyasını, internetsiz de çalışan tek bir HTML dosyasını ve PHP çalıştıran bir web alanı için hazır bir klasörü üretir. Son ikisi `dist` klasörüne yazılır. Klasörlerin açıklamaları İngilizce bölümdeki depo yapısında yer almaktadır.
+
+## Atıf
+
+Oyunu kullanırsanız lütfen aşağıdaki biçimde atıf yapınız.
+
+> Kose, U. (2026). *Research Before the New Year: A pixel RPG about finishing the research and still reaching the countdown* [Tarayıcı oyunu]. GitHub. https://github.com/utkukose/research-before-the-new-year
+
+[CITATION.cff](CITATION.cff) dosyası aynı bilgiyi makinelerin okuyabileceği biçimde vermektedir.
+
+## Lisans
+
+Oyunun kodu [MIT Lisansı](LICENSE) ile, metinleri, görselleri ve diğer içeriği [Creative Commons Atıf 4.0 Uluslararası Lisansı](LICENSE-CONTENT) ile yayımlanmaktadır. Jersey 10, Handjet ve Fusion Pixel yazı tipleri SIL Open Font License 1.1 ile kullanılmaktadır. Bayraklar famfamfam simge setinden alınmıştır ve kamu malıdır. Lisans dosyaları `vendor` klasöründedir. Geri sayımdan sonra çalan ezgi, geleneksel Auld Lang Syne ezgisidir.
+
+## İnsan-yapay zekâ işbirliği
+
+Bu oyun insan-yapay zekâ işbirliğiyle geliştirilmiştir. İnsan entelektüel birikimi ve uzmanlığı, oyunun temel çıkış noktasıdır. Yazar, geliştirmenin her aşamasını yönlendirmekte ve denetlemektedir. Oyunun nihai hâli, yazarın incelemesi ve onayından sonra sunulmaktadır.
+
+## Teşekkür
+
+Bir paragraf daha yazılırken yemeği bekleten herkese ve oyunda kendilerini canlandıran Gamze, Oscar ve Minnoş'a teşekkür edilmektedir. Jersey 10, Handjet ve Fusion Pixel yazı tiplerinin tasarımcılarına ve bayrak simgeleri için Mark James'e de teşekkür edilmektedir.
+
+[Sayfanın başına dönünüz](#research-before-the-new-year)
+
 ---
 
 <div align="center">
+
+<img src="docs/images/title.png" width="920" alt="Title screen of the game / Oyunun başlık ekranı">
 
 **Prof. Dr. Utku Kose**<br>
 Süleyman Demirel University · University of North Dakota · Universidad Panamericana · Vel Tech University<br>
 [utkukose.com](https://www.utkukose.com) · [ORCID 0000-0002-9652-6415](https://orcid.org/0000-0002-9652-6415) · [github.com/utkukose](https://github.com/utkukose)
 
-<sub>Research Before the New Year · First version: December 2026</sub>
+<sub>Research Before the New Year · First version: December 2026 · İlk sürüm: Aralık 2026</sub>
+
+🎄 **Happy New Year! · Mutlu yıllar!** 🎄
 
 </div>
-
-## Acknowledgments
-
-Thanks are due to everyone who waits with dinner while one more paragraph is being written, and to Oscar and Minnoş, the two animals of the family, who play themselves in the game. Thanks are also due to the designers of Jersey 10, Handjet and Fusion Pixel and to Mark James for the flag icons.
