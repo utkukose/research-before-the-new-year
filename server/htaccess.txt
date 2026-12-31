@@ -1,0 +1,16 @@
+# Research Before the New Year
+DirectoryIndex index.html
+<IfModule mod_mime.c>
+AddType application/manifest+json .webmanifest
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|webmanifest)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+<FilesMatch "\.png$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html application/json application/manifest+json
+</IfModule>

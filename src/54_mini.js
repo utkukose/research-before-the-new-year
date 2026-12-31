@@ -1,0 +1,37 @@
+// ===== Mini-games: focus, odd chart out, seminar =====
+const Mini = {
+  raf: 0, stop() { cancelAnimationFrame(this.raf); this.key = null; },
+  zoneMul() { return DF().zone * (has('analytic') ? 1.2 : 1) * (G.joy >= 70 ? 1.12 : G.joy < 25 ? 0.8 : 1) * (G.energy < 20 ? 0.85 : 1); },
+  end(score, cb) { this.stop(); const st = score >= 0.8 ? 3 : score >= 0.45 ? 2 : 1; SND.play(st > 1 ? 'good' : 'talk'); const el = document.getElementById('mgS'); if (el) el.innerHTML = [1, 2, 3].map(i => `<img class="ic big ${i <= st ? '' : 'off'}" alt="" src="${iconURL('star')}">`).join(''); setTimeout(() => { UI.closeAll(); cb(st); }, 850); },
+  // tap while the marker is in the green zone
+  focus(o, cb) {
+    const N = o.rounds || 5, zone = clamp(24 * (o.zone || 1) * this.zoneMul(), 9, 46); let r = 0, sc = 0, pos = 0, dir = 1, z0 = 0, lock = 0, sp = 62; const lines = [];
+    UI.panel(`<h2>${esc(o.title)}</h2><p class="mut">${t(o.lab ? 'mg_lab' : 'mg_focus')}</p><div class="paper" id="mgP"></div><div class="fbar"><i id="mgZ"></i><b id="mgM"></b></div><div class="row c"><span id="mgS" class="stars"></span></div><button class="big red" id="mgB">${IC(o.lab ? 'flask' : 'write')}${t('mg_tap')}</button>`, { cls: 'mini', lock: 1 });
+    const P = document.getElementById('mgP'), Z = document.getElementById('mgZ'), M = document.getElementById('mgM'); const dots = () => { document.getElementById('mgS').innerHTML = Array.from({ length: N }, (_, i) => `<u class="${i < r ? lines[i] : ''}"></u>`).join(''); }; const setZ = () => { z0 = rnd(4, 96 - zone); Z.style.left = z0 + '%'; Z.style.width = zone + '%'; }; setZ(); dots();
+    const hit = () => { if (lock) return; const c = z0 + zone / 2, d = Math.abs(pos - c); const k = d < zone * 0.22 ? 'p' : d <= zone / 2 ? 'h' : 'm'; lines[r] = k; sc += k === 'p' ? 1 : k === 'h' ? 0.75 : 0; SND.play(k === 'm' ? 'miss' : 'hit'); const ln = document.createElement('div'); ln.className = 'ln ' + k; ln.style.width = (k === 'm' ? 34 : 68 + Math.random() * 30) + '%'; P.appendChild(ln); r++; dots(); lock = 1; if (r >= N) { this.end(sc / N, cb); return; } setTimeout(() => { sp += 11; setZ(); lock = 0; }, 330); };
+    document.getElementById('mgB').onpointerdown = (e) => { e.preventDefault(); hit(); }; this.key = hit; let last = performance.now(); const go = (n) => { const dt = Math.min(0.05, (n - last) / 1000); last = n; if (!lock) { pos += dir * sp * dt; if (pos > 100) { pos = 100; dir = -1; } if (pos < 0) { pos = 0; dir = 1; } } M.style.left = pos + '%'; this.raf = requestAnimationFrame(go); }; this.raf = requestAnimationFrame(go);
+  },
+  // find the chart whose trend does not match
+  outlier(o, cb) {
+    const N = 3, cells = G.diff === 0 ? 6 : 9; let r = 0, sc = 0, T = 0, odd = 0, lock = 0; const lim = 9 * clamp(this.zoneMul(), 0.7, 1.4);
+    UI.panel(`<h2>${t('a_analyze')}</h2><p class="mut">${t('mg_out')}</p><div class="fbar thin"><i id="mgT" class="tm"></i></div><div class="cells" id="mgC"></div><div class="row c"><span id="mgS" class="stars"></span></div>`, { cls: 'mini', lock: 1 });
+    const C = document.getElementById('mgC'), res = []; const dots = () => { document.getElementById('mgS').innerHTML = Array.from({ length: N }, (_, i) => `<u class="${i < r ? res[i] : ''}"></u>`).join(''); };
+    const draw = (up, kind, c) => { const cv = mk(46, 34), x = g2(cv); R(x, '#fffdf6', 0, 0, 46, 34); R(x, '#8f98a6', 4, 3, 1, 28); R(x, '#8f98a6', 4, 30, 39, 1); let py = null; for (let i = 0; i < 9; i++) { const k = i / 8, y = (up ? 26 - k * 19 : 7 + k * 19) + rnd(-2.6, 2.6), X = 7 + i * 4; if (kind === 0) R(x, c, X, y, 3, 30 - y); else if (kind === 1) { R(x, c, X, y, 3, 3); } else { if (py !== null) { const n = 4; for (let q = 0; q <= n; q++) R(x, c, X - 4 + q, lerp(py, y, q / n), 2, 2); } py = y; } } return cv.toDataURL(); };
+    const round = () => { lock = 0; T = lim; odd = Math.floor(Math.random() * cells); const up = Math.random() < 0.5, kind = r % 3, c = pick(['#c22f3b', '#2f6fb5', '#2f7d5b', '#c2661a', '#7c4d93']); C.innerHTML = Array.from({ length: cells }, (_, i) => `<button data-i="${i}"><img alt="" src="${draw(i === odd ? !up : up, kind, c)}"></button>`).join(''); dots(); };
+    const done1 = (ok) => { if (lock) return; lock = 1; res[r] = ok ? 'p' : 'm'; if (ok) sc += 0.6 + 0.4 * clamp(T / lim * 1.5, 0, 1); SND.play(ok ? 'hit' : 'miss'); const b = C.children[odd]; if (b) b.classList.add('ok'); r++; dots(); if (r >= N) { this.end(sc / N, cb); return; } setTimeout(round, 620); };
+    C.onclick = (e) => { const b = e.target.closest('button'); if (b) done1(+b.dataset.i === odd); }; round(); let last = performance.now(); const go = (n) => { const dt = Math.min(0.05, (n - last) / 1000); last = n; if (!lock) { T -= dt; if (T <= 0) done1(false); } const e = document.getElementById('mgT'); if (e) e.style.width = clamp(T / lim * 100, 0, 100) + '%'; this.raf = requestAnimationFrame(go); }; this.raf = requestAnimationFrame(go);
+  },
+  // choose the response that the listener needs
+  lecture(o, cb) {
+    const N = 6, K = [['q', 'chat', 'mg_answer'], ['sleep', 'smile', 'mg_joke'], ['chart', 'idea', 'mg_example']]; let r = 0, sc = 0, T = 0, cur = 0, who = 0, lock = 0; const lim = 4.2 * clamp(this.zoneMul(), 0.7, 1.4) * (o.hard ? 0.72 : 1); const S = Array.from({ length: 5 }, () => randLook());
+    UI.panel(`<h2>${t('tk_talk')}</h2><p class="mut">${t('mg_talk')}</p><div class="aud" id="mgA"></div><div class="fbar thin"><i id="mgT" class="tm"></i></div><div class="tri">${K.map((k, i) => `<button data-i="${i}">${IC(k[1], 'l')}<span>${t(k[2])}</span></button>`).join('')}</div><div class="row c"><span id="mgS" class="stars"></span></div>`, { cls: 'mini', lock: 1 });
+    const A = document.getElementById('mgA'), res = [], face = S.map(L => bust(L, 3)); const dots = () => { document.getElementById('mgS').innerHTML = Array.from({ length: N }, (_, i) => `<u class="${i < r ? res[i] : ''}"></u>`).join(''); };
+    const round = () => { lock = 0; T = lim; cur = Math.floor(Math.random() * 3); who = Math.floor(Math.random() * 5); A.innerHTML = face.map((f, i) => `<div class="${i === who ? 'on' : ''}">${i === who ? `<em>${IC(K[cur][0], 'l')}</em>` : ''}<img alt="" src="${f}"></div>`).join(''); dots(); };
+    const done1 = (ok) => { if (lock) return; lock = 1; res[r] = ok ? 'p' : 'm'; if (ok) sc += 0.7 + 0.3 * clamp(T / lim * 1.6, 0, 1); SND.play(ok ? 'hit' : 'miss'); r++; dots(); if (r >= N) { this.end(sc / N, cb); return; } setTimeout(round, 380); };
+    document.querySelector('#modal .tri').onclick = (e) => { const b = e.target.closest('button'); if (b) done1(+b.dataset.i === cur); }; round(); let last = performance.now(); const go = (n) => { const dt = Math.min(0.05, (n - last) / 1000); last = n; if (!lock) { T -= dt; if (T <= 0) done1(false); } const e = document.getElementById('mgT'); if (e) e.style.width = clamp(T / lim * 100, 0, 100) + '%'; this.raf = requestAnimationFrame(go); }; this.raf = requestAnimationFrame(go);
+  }
+};
+const BUSTC = {};
+function bust(L, s, party) { // head and shoulders; the crop is taller with a party hat
+  const k = lookCode(L) + s + (party ? 'p' + (party.hat || 0) + (party.open ? 'o' : '') : ''); if (BUSTC[k]) return BUSTC[k]; const pb = buildHuman(L, 0, 'stand', 0, party), src = pb.canvas(), hat = party && party.hat, H = hat ? 42 : 32, top = clamp(pb.top - (hat ? 17 : L.head === 4 ? 10 : 6), 0, 40), c = mk(34 * s, H * s), x = g2(c); x.drawImage(src, HCX - 17, top, 34, H, 0, 0, 34 * s, H * s); return BUSTC[k] = c.toDataURL();
+}

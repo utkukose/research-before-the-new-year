@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this game, please cite it as below."
+title: "Research Before the New Year: A Pixel RPG About Finishing the Research and Still Reaching the Countdown"
+abstract: >-
+  A pixel role-playing game in ten languages that runs in the browser. During
+  the last five days of the year the player works on research tasks, passes
+  work to colleagues, persuades people to join the New Year celebration and
+  tries to reach the countdown in the town square in time. It has three levels
+  of difficulty, a tutorial, a guide without spoilers and a leaderboard with
+  real players and fictional rivals.
+type: software
+authors:
+  - family-names: "Kose"
+    given-names: "Utku"
+    orcid: "https://orcid.org/0000-0002-9652-6415"
+    affiliation: "Süleyman Demirel University, Isparta, Türkiye"
+version: "1.2"
+date-released: "2026-12-31"
+license: MIT
+url: "https://utkukose.github.io/research-before-the-new-year/"
+repository-code: "https://github.com/utkukose/research-before-the-new-year"
+keywords:
+  - browser game
+  - pixel art
+  - role-playing game
+  - research life
+  - work-life balance
+  - New Year
+  - multilingual
+  - leaderboard
