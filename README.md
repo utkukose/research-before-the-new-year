@@ -62,7 +62,7 @@ The town has four areas: The neighbourhood, the campus, the square and the lake.
 
 Some work is a small game of skill, and unexpected news may arrive during the day. A small business can be run next to the research. It pays, but it strains the time. Money is only one of the gains: Ideas, data, reputation, joy and friendship count as well.
 
-The game also has guest stars from real life. Gamze, the wife and research partner of the author, is a health tourism researcher. She works on her own paper in the library, can join the project of the player as a co-investigator and can write a joint paper with the player. She also walks Oscar the toy poodle by the lake and in the square. Minnoş the three-legged cat lives in the town as well.
+The game also has guest stars from real life. Gamze, the wife and research partner of the author, is a health tourism researcher. She works on her own paper in the library, can join the project of the player as a co-investigator and can write a joint paper with the player. Oscar, the toy poodle she walks by the lake and in the square, is the couple's own dog. Minnoş, the three-legged cat of the neighbourhood, is the cat of the author's family.
 
 This page does not give away how the game is solved, and neither does the guide inside the game. Discovering it is part of the play.
 
@@ -188,7 +188,7 @@ Kasabada dört bölge vardır: Mahalle, kampüs, meydan ve göl kıyısı. Labor
 
 Bazı işler küçük beceri oyunlarıyla tamamlanır, gün içinde beklenmedik haberler de gelebilir. Dileyen oyuncu, araştırmanın yanında küçük bir iş de kurabilir. Bu iş para kazandırır, ama zamanı ve enerjiyi zorlar. Oyundaki tek kazanç para değildir: Fikir, veri, itibar, neşe ve dostluk da en az para kadar değerlidir.
 
-Oyunda gerçek hayattan konuk oyuncular da yer almaktadır. Yazarın eşi ve araştırma arkadaşı Gamze, sağlık turizmi alanında çalışan bir araştırmacıdır. Oyuncu, Gamze ile kütüphanede ortak bir makale yazabilir ve onu projesine ortak araştırmacı olarak davet edebilir. Köpekleri Oscar'ı göl kıyısında ve meydanda gezdiren de Gamze'dir. Üç ayaklı kedi Minnoş da kasabanın sakinlerindendir.
+Oyunda gerçek hayattan konuk oyuncular da yer almaktadır. Yazarın eşi ve araştırma arkadaşı Gamze, sağlık turizmi alanında çalışan bir araştırmacıdır. Oyuncu, Gamze ile kütüphanede ortak bir makale yazabilir ve onu projesine ortak araştırmacı olarak davet edebilir. Gamze'nin göl kıyısında ve meydanda gezdirdiği toy poodle Oscar, çiftin kendi köpeğidir. Mahallede karşılaşılan üç ayaklı kedi Minnoş ise yazarın ailesinin kedisidir.
 
 Bu sayfada da oyunun içindeki rehberde de çözüm anlatılmaz. Oyunun keyfi, çözümü kendi başına bulmaktadır.
 
