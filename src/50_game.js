@@ -22,7 +22,7 @@ const NPC = {
   claire: { w: { l: 2, e: -1, h: 0, o: 3, t: 1 }, L: { g: 'f', body: 0, h: 174, w: 60, skin: 1, hair: 13, hc: 4, fac: 0, gl: 0, head: 0, top: 0, tc: 0, bc: 5, sc: 4, hcol: 0 }, hi: 'Bonne année !' },
   ivan: { w: { l: 1, e: 2, h: 2, o: -1, t: 1 }, L: { g: 'm', body: 1, h: 178, w: 82, skin: 0, hair: 3, hc: 8, fac: 5, gl: 1, head: 0, top: 2, tc: 1, bc: 3, sc: 0, hcol: 0 }, hi: 'С Новым годом!' },
   mei: { w: { l: 0, e: 1, h: 0, o: 3, t: 2 }, L: { g: 'f', body: 0, h: 165, w: 52, skin: 1, hair: 11, hc: 0, fac: 0, gl: 0, head: 1, top: 0, tc: 8, bc: 0, sc: 1, hcol: 1 }, hi: '新年快乐！' },
-  gamze: { w: { l: -1, e: 3, h: 1, o: 1, t: 2 }, L: { g: 'f', body: 1, h: 166, w: 58, skin: 1, hair: 6, hc: 6, fac: 0, gl: 0, head: 0, top: 0, tc: 6, bc: 5, sc: 1, hcol: 0 }, hi: 'Mutlu yıllar!' },
+  gamze: { w: { l: 1, e: 3, h: 1, o: -1, t: 2 }, L: { g: 'f', body: 1, h: 166, w: 58, skin: 1, hair: 6, hc: 6, fac: 0, gl: 0, head: 0, top: 0, tc: 6, bc: 5, sc: 1, hcol: 0 }, hi: 'Mutlu yıllar!' },
   fam: { w: { l: -2, e: 3, h: 1, o: 0, t: 3 } }
 };
 const GUESTS = ['maya', 'kenji', 'amara', 'elena', 'weber', 'mehmet', 'rosa', 'luca', 'claire', 'ivan', 'mei', 'gamze'];
@@ -41,11 +41,13 @@ function whereNpc(id, d, m) {
     case 'claire': return h >= 10 && h < 20.5 ? ['kafe', 'claire'] : null;
     case 'mei': return h >= 11 && h < 21 ? ['meydan', 'mei'] : null;
     case 'ivan': return h >= 8 && h < 23 ? ['kulube', 'ivan'] : null;
-    case 'gamze': return h >= 9 && h < 13 ? ['gol', 'gamze'] : h >= 13 && h < 17.5 ? ['meydan', 'gamze'] : h >= 17.5 && h < 21 ? ['kafe', 'p0'] : null;
+    case 'gamze': return h >= 9 && h < 11.5 || d === 3 && h >= 12 && h < 17.5 ? ['kutuphane', 'gamze'] : h >= 11.5 && h < 14 ? ['gol', 'gamze'] : h >= 14 && h < 17.5 ? ['meydan', 'gamze'] : h >= 17.5 && h < 21 ? ['kafe', 'p0'] : null;
   } return null;
 }
 // Oscar walks with Gamze by the lake and in the square, unless he is the player's own dog
-const dogWith = () => { const w = G.P.pet === 0 ? null : whereNpc('gamze', G.d, G.min); return w && w[0] !== 'kafe' ? w[0] : null; };
+const dogWith = () => { const w = G.P.pet === 0 ? null : whereNpc('gamze', G.d, G.min); return w && (w[0] === 'gol' || w[0] === 'meydan') ? w[0] : null; };
+// Gamze is a researcher: she can join the project as a co-investigator once there is a draft
+const canJoin = () => { const q = G.tk.grant; return (q.s === 1 || q.s === 2) && !q.co && !q.done && !q.fail; };
 const HOURS = { kutuphane: [8, 22], fakulte: [7, 22], lab: [7, 22], kafe: [8, 23], hediye: [9, 20], bakkal: [8, 21], pazar: [11, 22], kulube: [8, 23] };
 const AREA = { ev: 'mahalle', ofis: 'kampus', lab: 'kampus', amfi: 'kampus', kutuphane: 'kampus', kafe: 'meydan', kulube: 'gol' };
 const DOORH = { ev: 'ev', ofis: 'fakulte', amfi: 'fakulte', lab: 'lab', kutuphane: 'kutuphane', kafe: 'kafe', kulube: 'kulube' };
@@ -116,7 +118,7 @@ function deskJobs(desk) {
   if (Q.thesis.s === 2) add('thesis', 'th2', null, 100, 14, 'focus', (st) => { Q.thesis.q = st; Q.thesis.s = 3; UI.toast(t('to_reviewed'), 'good', 'book'); });
   if (Q.talk.s === 0 && !Q.talk.fail) add('talk', 'ta0', { i: 1 }, 80, 10, null, () => { Q.talk.s = 1; UI.toast(t('to_slides'), 'good', 'mic'); });
   if (Q.grant.s === 0 && !Q.grant.fail) add('grant', 'gr0', { i: 3 }, 80, 12, null, () => { Q.grant.s = 1; UI.toast(t('to_draft'), 'good', 'brief'); });
-  if (Q.grant.s === 2 && !Q.grant.done && !Q.grant.fail) add('grant', 'gr2', { dt: 2 }, 150, 20, 'focus', (st) => finishTask('grant', st));
+  if (Q.grant.s === 2 && !Q.grant.done && !Q.grant.fail) add('grant', 'gr2', { dt: 2 }, Q.grant.co ? 100 : 150, Q.grant.co ? 14 : 20, 'focus', (st) => finishTask('grant', st + (Q.grant.co ? 0.5 : 0)));
   return J;
 }
 function doJob(j) {
@@ -165,12 +167,14 @@ function talkTo(id) {
   if (id === 'amara' && G.biz && !G.biz.staff) O.push({ t: t('op_staff'), ic: 'brief', hot: 1, fn: () => persuade('amara', 'work', () => { G.biz.staff = 1; UI.toast(t('to_staff'), 'good', 'brief'); }) });
   if (id === 'luca') O.push({ t: t('op_order'), ic: 'coffee', hot: 1, fn: () => { UI.closeAll(); UI.shop('kafe'); } });
   if (id === 'rosa' && !daily('shovel') && G.d < 4) O.push({ t: t('op_shovel'), ic: 'snow', sub: [['clock', '35 ' + t('u_min')], ['bolt', '-9']], fn: () => { UI.closeAll(); passTime(35, { rest: 1 }, () => { setDaily('shovel'); lifeDo('rosa'); gain({ e: -9, j: 8, i: 1, b: { rosa: 16 } }); G.bag.cookie += 2; UI.toast(t('to_shovel'), 'good', 'cookie'); }); } });
+  if (id === 'gamze' && canJoin()) O.push({ t: t('op_coinv'), ic: 'pass', hot: 1, dis: G.cool[id] > absT(), sub: G.cool[id] > absT() ? [['clock', hhmm(G.cool[id] % 1440)]] : null, fn: () => persuade('gamze', 'work', () => { Q.grant.co = 1; gain({ dt: 1 }); UI.toast(t('to_coinv'), 'good', 'brief'); passFx('gamze'); }) });
+  if (id === 'gamze' && !(APP.S && APP.S.out) && (G.fl.joint || 0) < 2 && !daily('joint')) { const c = research(50, 8); O.push({ t: t('op_joint'), ic: 'write', dis: G.energy < 10, sub: [['clock', c.m + ' ' + t('u_min')], ['bolt', '-' + c.e], ['data', '+1']], fn: () => { UI.closeAll(); passTime(c.m, { rest: 1 }, () => { setDaily('joint'); const n = G.fl.joint = (G.fl.joint || 0) + 1; gain(n < 2 ? { e: -c.e, j: 3, r: 2, i: 1, dt: 1, b: { gamze: 14 } } : { e: -c.e, j: 8, r: 8, dt: 1, b: { gamze: 14 } }); UI.toast(t('to_joint' + n), 'good', 'write'); SND.play(n < 2 ? 'good' : 'big'); if (n > 1) confetti(G.x, G.y - 40, 40); }); } }); }
   if (id === 'gamze' && dogWith() && !daily('dogwalk')) O.push({ t: t('op_dogwalk'), ic: 'paw', sub: [['clock', '25 ' + t('u_min')], ['bolt', '-5']], fn: () => { UI.closeAll(); SND.play('woof'); passTime(25, { rest: 1 }, () => { setDaily('dogwalk'); lifeDo('dogwalk'); gain({ e: -5, j: 10, i: 1, b: { gamze: 16 } }); UI.toast(t('to_dogwalk'), 'good', 'paw'); }); } });
   if (!G.yes[id]) O.push({ t: t('op_invite'), ic: 'party', dis: G.cool[id] > absT(), sub: G.cool[id] > absT() ? [['clock', hhmm(G.cool[id] % 1440)]] : null, fn: () => persuade(id, 'inv', () => { G.yes[id] = 1; UI.toast(t('to_yes', { a: t('n_' + id), b: yesN(), c: DF().guests }), 'good', 'party'); }) });
   if (!daily('t_' + id)) O.push({ t: t('op_chat'), ic: 'chat', sub: [['clock', '10 ' + t('u_min')]], fn: () => { setDaily('t_' + id); const n = 1 + (G.d + id.length) % 2; UI.closeAll(); passTime(10, null, () => { const g = { b: { [id]: 7 }, j: 3 }; if (id === 'ivan') g.i = 1; if (id === 'mei') g.j = 7; gain(g); if (id === 'ivan') lifeDo('ivan'); say(id, G.yes[id] ? 's_seeyou' : 's_' + id + '_' + n, back); }); } });
   const give = Object.keys(G.bag).filter(k => G.bag[k] > 0); if (give.length && !daily('g_' + id)) O.push({ t: t('op_give'), ic: 'gift', fn: () => giveMenu(id, back) });
   O.push({ t: t('op_bye'), ic: 'close', fn: () => UI.closeAll() });
-  UI.dialog({ who: id, name: t('n_' + id), role: t('r_' + id), text: t(G.yes[id] ? 's_seeyou' : 'h_' + id), opts: O, bond: bondOf(id) });
+  UI.dialog({ who: id, name: t('n_' + id), role: t('r_' + id), text: t(id === 'gamze' && canJoin() ? 'h_gamze_g' : G.yes[id] ? 's_seeyou' : id === 'gamze' && !(APP.S && APP.S.out) ? 'h_gamze_w' : 'h_' + id), opts: O, bond: bondOf(id) });
 }
 function say(id, key, next, vars) { UI.dialog({ who: id, name: npcName(id), text: t(key, vars), opts: [{ t: t('ui_ok'), ic: 'check', fn: () => { if (next) next(); else UI.closeAll(); } }], bond: bondOf(id) }); }
 function giveMenu(id, back) { const V = { coffee: 12, cookie: 12, gift: 24 }; UI.dialog({ who: id, name: npcName(id), text: t('d_give'), bond: bondOf(id), opts: Object.keys(V).filter(k => G.bag[k] > 0).map(k => ({ t: t('it_' + k) + ' ×' + G.bag[k], ic: k, fn: () => { G.bag[k]--; setDaily('g_' + id); if (id.slice(0, 3) === 'fam') { gain({ fam: k === 'gift' ? 14 : 5, j: 4 }); if (k === 'gift') { G.giftFam++; lifeDo('gift'); } } else gain({ b: { [id]: V[k] }, j: 3 }); say(id, 'd_thanks', back); } })).concat([{ t: t('ui_back'), ic: 'close', fn: back }]) }); }

@@ -14,12 +14,12 @@ ui_ok|Tamam|OK|Vale|D'accord|Alles klar|Va bene|好的|Хорошо|ठीक �
 ui_next|İleri|Next|Siguiente|Suivant|Weiter|Avanti|下一步|Далее|आगे|次へ
 ui_go|Oyuna başla|Start the game|Empezar|Commencer|Spiel starten|Inizia|开始游戏|Начать игру|खेल शुरू करें|ゲーム開始
 ui_random|Rastgele|Random|Al azar|Au hasard|Zufällig|A caso|随机生成|Случайно|यादृच्छिक|おまかせ
-ui_pause|Duraklatıldı|Paused|En pausa|En pause|Pause|In pausa|已暂停|Пауза|रुका हुआ|一時停止
+ui_pause|Oyun duraklatıldı|Paused|En pausa|En pause|Pause|In pausa|已暂停|Пауза|रुका हुआ|一時停止
 ui_quit|Ana menüye dön|Back to main menu|Volver al menú|Retour au menu|Zum Hauptmenü|Torna al menu|返回主菜单|В главное меню|मुख्य मेनू पर जाएँ|メニューへ戻る
-ui_autosave|Oyun bu cihaza kendiliğinden kaydedilir.|The game saves itself on this device.|La partida se guarda sola en este dispositivo.|La partie s'enregistre toute seule sur cet appareil.|Das Spiel speichert sich auf diesem Gerät von selbst.|La partita si salva da sola su questo dispositivo.|游戏会自动保存在本设备上。|Игра сама сохраняется на этом устройстве.|खेल इस डिवाइस पर अपने आप सहेजा जाता है।|ゲームはこの端末に自動で保存されます。
+ui_autosave|Oyununuz bu cihaza otomatik olarak kaydedilir.|The game saves itself on this device.|La partida se guarda sola en este dispositivo.|La partie s'enregistre toute seule sur cet appareil.|Das Spiel speichert sich auf diesem Gerät von selbst.|La partita si salva da sola su questo dispositivo.|游戏会自动保存在本设备上。|Игра сама сохраняется на этом устройстве.|खेल इस डिवाइस पर अपने आप सहेजा जाता है।|ゲームはこの端末に自動で保存されます。
 ui_share|Paylaş|Share|Compartir|Partager|Teilen|Condividi|分享|Поделиться|साझा करें|シェア
 ui_card|Sonuç görseli|Result image|Imagen del resultado|Image du résultat|Ergebnisbild|Immagine del risultato|成绩图片|Картинка с итогом|परिणाम चित्र|結果画像
-ui_copied|Panoya kopyalandı.|Copied to the clipboard.|Copiado al portapapeles.|Copié dans le presse-papiers.|In die Zwischenablage kopiert.|Copiato negli appunti.|已复制到剪贴板。|Скопировано в буфер обмена.|क्लिपबोर्ड पर कॉपी हो गया।|クリップボードにコピーしました。
+ui_copied|Metin panoya kopyalandı.|Copied to the clipboard.|Copiado al portapapeles.|Copié dans le presse-papiers.|In die Zwischenablage kopiert.|Copiato negli appunti.|已复制到剪贴板。|Скопировано в буфер обмена.|क्लिपबोर्ड पर कॉपी हो गया।|クリップボードにコピーしました。
 ui_eve|31 Aralık sabahına dön|Go back to 31 December|Volver al 31 de diciembre|Revenir au 31 décembre|Zurück zum 31. Dezember|Torna al 31 dicembre|回到12月31日早晨|Вернуться в утро 31 декабря|31 दिसंबर की सुबह पर लौटें|12月31日の朝に戻る
 ui_again|Yeni karakterle oyna|Play with a new character|Jugar con otro personaje|Jouer avec un autre personnage|Mit neuer Figur spielen|Gioca con un nuovo personaggio|换个角色再玩|Играть новым персонажем|नए पात्र के साथ खेलें|新しいキャラで遊ぶ
 ui_title|Ana menü|Main menu|Menú principal|Menu principal|Hauptmenü|Menu principale|主菜单|Главное меню|मुख्य मेनू|メインメニュー
@@ -32,10 +32,10 @@ ui_tasks|Görevler|Tasks|Tareas|Tâches|Aufgaben|Compiti|任务|Задачи|क
 ui_people|Kişiler|People|Gente|Personnes|Leute|Persone|人物|Люди|लोग|人びと
 ui_bag|Çanta|Bag|Bolsa|Sac|Tasche|Borsa|背包|Сумка|थैला|バッグ
 ui_track|Takip et|Track|Seguir|Suivre|Verfolgen|Segui|追踪|Следить|ट्रैक करें|追跡
-ui_life|Araştırmanın dışındaki hayat|Life outside research|La vida fuera de la investigación|La vie en dehors de la recherche|Das Leben neben der Forschung|La vita fuori dalla ricerca|研究之外的生活|Жизнь вне науки|शोध के बाहर का जीवन|研究のそとの暮らし
+ui_life|Araştırma dışındaki hayat|Life outside research|La vida fuera de la investigación|La vie en dehors de la recherche|Das Leben neben der Forschung|La vita fuori dalla ricerca|研究之外的生活|Жизнь вне науки|शोध के बाहर का जीवन|研究のそとの暮らし
 ui_use|Kullan|Use|Usar|Utiliser|Benutzen|Usa|使用|Взять|उपयोग करें|使う
-ui_tobag|Çantaya|To bag|A la bolsa|Dans le sac|In die Tasche|In borsa|放入背包|В сумку|थैले में|バッグへ
-ui_travel|Nereye?|Where to?|¿Adónde?|Où aller ?|Wohin?|Dove andiamo?|去哪里？|Куда едем?|कहाँ चलें?|どこへ行く？
+ui_tobag|Çantaya eklenir|To bag|A la bolsa|Dans le sac|In die Tasche|In borsa|放入背包|В сумку|थैले में|バッグへ
+ui_travel|Nereye gidelim?|Where to?|¿Adónde?|Où aller ?|Wohin?|Dove andiamo?|去哪里？|Куда едем?|कहाँ चलें?|どこへ行く？
 ui_daygo|Güne başla|Start the day|Empezar el día|Commencer la journée|Tag beginnen|Inizia la giornata|开始新的一天|Начать день|दिन शुरू करें|一日を始める
 ui_done|Görev tamamlandı|Task completed|Tarea completada|Tâche accomplie|Aufgabe erledigt|Compito completato|任务完成|Задача выполнена|कार्य पूरा हुआ|タスク完了
 u_h|sa|h|h|h|Std.|h|小时|ч|घं.|時間
@@ -50,7 +50,7 @@ cr_name|Ad|Name|Nombre|Nom|Name|Nome|名字|Имя|नाम|名前
 cr_gender|Cinsiyet|Gender|Género|Genre|Geschlecht|Genere|性别|Пол|लिंग|性別
 g_f|Kadın|Woman|Mujer|Femme|Frau|Donna|女|Женщина|महिला|女性
 g_m|Erkek|Man|Hombre|Homme|Mann|Uomo|男|Мужчина|पुरुष|男性
-g_x|Belirtmek istemem|Prefer not to say|Prefiero no decirlo|Je préfère ne pas dire|Keine Angabe|Preferisco non dirlo|不想透露|Не указывать|बताना नहीं चाहते|回答しない
+g_x|Belirtmek istemiyorum|Prefer not to say|Prefiero no decirlo|Je préfère ne pas dire|Keine Angabe|Preferisco non dirlo|不想透露|Не указывать|बताना नहीं चाहते|回答しない
 cr_country|Ülke|Country|País|Pays|Land|Paese|国家或地区|Страна|देश|国
 cr_h|Boy|Height|Altura|Taille|Größe|Altezza|身高|Рост|कद|身長
 cr_w|Kilo|Weight|Peso|Poids|Gewicht|Peso|体重|Вес|वज़न|体重
@@ -58,7 +58,7 @@ cr_body|Vücut tipi|Body type|Tipo de cuerpo|Silhouette|Körperbau|Corporatura|�
 b0|İnce|Slim|Delgado|Mince|Schlank|Snella|苗条|Стройное|पतला|細身
 b1|Orta|Average|Medio|Moyenne|Normal|Media|匀称|Среднее|सामान्य|ふつう
 b2|Atletik|Athletic|Atlético|Athlétique|Sportlich|Atletica|健壮|Спортивное|सुडौल|筋肉質
-b3|Kıvrımlı|Curvy|Con curvas|Pulpeuse|Kurvig|Formosa|丰满|Округлое|भरा हुआ|曲線的
+b3|Dolgun|Curvy|Con curvas|Pulpeuse|Kurvig|Formosa|丰满|Округлое|भरा हुआ|曲線的
 b4|İri|Broad|Robusto|Forte|Kräftig|Robusta|高大|Крупное|चौड़ा|がっしり
 cr_skin|Ten rengi|Skin tone|Tono de piel|Teint|Hautton|Carnagione|肤色|Тон кожи|त्वचा का रंग|肌の色
 cr_hair|Saç|Hair|Pelo|Coiffure|Frisur|Capelli|发型|Причёска|बाल|髪型
@@ -67,8 +67,8 @@ cr_fac|Sakal ve bıyık|Facial hair|Barba y bigote|Barbe et moustache|Bart|Barba
 cr_gl|Gözlük|Glasses|Gafas|Lunettes|Brille|Occhiali|眼镜|Очки|चश्मा|メガネ
 cr_head|Başlık|Headwear|Tocado|Couvre-chef|Kopfbedeckung|Copricapo|头饰|Головной убор|सिर का पहनावा|かぶりもの
 cr_top|Üst giyim|Top|Parte de arriba|Haut|Oberteil|Sopra|上衣|Верх|ऊपर का पहनावा|トップス
-cr_tc|Üst rengi|Top colour|Color de arriba|Couleur du haut|Farbe des Oberteils|Colore sopra|上衣颜色|Цвет верха|ऊपर का रंग|トップスの色
-cr_bc|Pantolon rengi|Trouser colour|Color del pantalón|Couleur du pantalon|Hosenfarbe|Colore dei pantaloni|裤子颜色|Цвет брюк|पतलून का रंग|パンツの色
+cr_tc|Üst giyim rengi|Top colour|Color de arriba|Couleur du haut|Farbe des Oberteils|Colore sopra|上衣颜色|Цвет верха|ऊपर का रंग|トップスの色
+cr_bc|Alt giyim rengi|Trouser colour|Color del pantalón|Couleur du pantalon|Hosenfarbe|Colore dei pantaloni|裤子颜色|Цвет брюк|पतलून का रंग|パンツの色
 cr_sc|Atkı|Scarf|Bufanda|Écharpe|Schal|Sciarpa|围巾|Шарф|मफ़लर|マフラー
 cr_field|Araştırma alanı|Research field|Área de investigación|Domaine de recherche|Forschungsfeld|Campo di ricerca|研究领域|Область науки|शोध का क्षेत्र|研究分野
 f0|Mühendislik ve bilişim|Engineering and computing|Ingeniería e informática|Ingénierie et informatique|Ingenieurwesen und Informatik|Ingegneria e informatica|工程与计算机|Инженерия и ИТ|इंजीनियरिंग और कंप्यूटिंग|工学・情報
@@ -77,31 +77,31 @@ f2|Doğa bilimleri|Natural sciences|Ciencias naturales|Sciences naturelles|Natur
 f3|Sosyal bilimler|Social sciences|Ciencias sociales|Sciences sociales|Sozialwissenschaften|Scienze sociali|社会科学|Общественные науки|सामाजिक विज्ञान|社会科学
 f4|Sanat ve beşerî bilimler|Arts and humanities|Artes y humanidades|Arts et lettres|Kunst und Geisteswissenschaften|Arti e discipline umanistiche|艺术与人文|Искусство и гуманитарные науки|कला और मानविकी|芸術・人文学
 f5|Eğitim bilimleri|Education|Educación|Sciences de l'éducation|Erziehungswissenschaft|Scienze dell'educazione|教育学|Педагогика|शिक्षा|教育学
-cr_traits|Eğilimler (iki tane)|Tendencies (choose two)|Tendencias (elige dos)|Tendances (deux au choix)|Neigungen (zwei wählen)|Tendenze (scegline due)|性格倾向（选两项）|Склонности (выберите две)|झुकाव (दो चुनें)|傾向（2つ選択）
-tr0|Sabahçı|Early bird|Madrugar|Lève-tôt|Frühaufsteher|Mattiniero|早起型|Жаворонок|सुबह जल्दी उठना|朝型
-td0|Gün 06.30'da başlar, öğleden önce iş daha az yorar.|The day starts at 06:30 and work before noon is less tiring.|El día empieza a las 06:30 y trabajar antes del mediodía cansa menos.|La journée commence à 6 h 30, le travail du matin fatigue moins.|Der Tag beginnt um 06:30 Uhr, Arbeit am Vormittag ermüdet weniger.|La giornata inizia alle 06:30 e il lavoro del mattino stanca meno.|一天从6:30开始，上午工作更省力。|День начинается в 06:30, работа до полудня меньше утомляет.|दिन 06:30 पर शुरू होता है, दोपहर से पहले काम कम थकाता है।|1日が6:30に始まり、午前の仕事は疲れにくい。
+cr_traits|Eğilimler (iki tane seçiniz)|Tendencies (choose two)|Tendencias (elige dos)|Tendances (deux au choix)|Neigungen (zwei wählen)|Tendenze (scegline due)|性格倾向（选两项）|Склонности (выберите две)|झुकाव (दो चुनें)|傾向（2つ選択）
+tr0|Erkenci|Early bird|Madrugar|Lève-tôt|Frühaufsteher|Mattiniero|早起型|Жаворонок|सुबह जल्दी उठना|朝型
+td0|Güne 06.30'da başlarsınız, öğleden önce çalışmak sizi daha az yorar.|The day starts at 06:30 and work before noon is less tiring.|El día empieza a las 06:30 y trabajar antes del mediodía cansa menos.|La journée commence à 6 h 30, le travail du matin fatigue moins.|Der Tag beginnt um 06:30 Uhr, Arbeit am Vormittag ermüdet weniger.|La giornata inizia alle 06:30 e il lavoro del mattino stanca meno.|一天从6:30开始，上午工作更省力。|День начинается в 06:30, работа до полудня меньше утомляет.|दिन 06:30 पर शुरू होता है, दोपहर से पहले काम कम थकाता है।|1日が6:30に始まり、午前の仕事は疲れにくい。
 tr1|Gece kuşu|Night owl|Trasnochar|Couche-tard|Nachteule|Nottambulo|夜猫子|Сова|रात का उल्लू|夜型
-td1|Saat 19.00'dan sonra iş daha az yorar.|Work after 19:00 is less tiring.|Trabajar después de las 19:00 cansa menos.|Le travail après 19 h fatigue moins.|Arbeit nach 19 Uhr ermüdet weniger.|Dopo le 19:00 il lavoro stanca meno.|19:00以后工作更省力。|После 19:00 работа меньше утомляет.|19:00 के बाद काम कम थकाता है।|19時以降の仕事は疲れにくい。
+td1|Saat 19.00'dan sonra çalışmak sizi daha az yorar.|Work after 19:00 is less tiring.|Trabajar después de las 19:00 cansa menos.|Le travail après 19 h fatigue moins.|Arbeit nach 19 Uhr ermüdet weniger.|Dopo le 19:00 il lavoro stanca meno.|19:00以后工作更省力。|После 19:00 работа меньше утомляет.|19:00 के बाद काम कम थकाता है।|19時以降の仕事は疲れにくい。
 tr2|Dışa dönük|Outgoing|Don de gentes|Sens du contact|Gesellig|Estroverso|外向|Общительность|मिलनसार|社交的
-td2|İnsanları ikna etmek kolaylaşır.|People are easier to persuade.|Es más fácil convencer a la gente.|Il est plus facile de convaincre.|Leute lassen sich leichter überzeugen.|È più facile convincere le persone.|更容易说服别人。|Людей легче убедить.|लोगों को मनाना आसान होता है।|人を説得しやすい。
+td2|İnsanları daha kolay ikna edersiniz.|People are easier to persuade.|Es más fácil convencer a la gente.|Il est plus facile de convaincre.|Leute lassen sich leichter überzeugen.|È più facile convincere le persone.|更容易说服别人。|Людей легче убедить.|लोगों को मनाना आसान होता है।|人を説得しやすい。
 tr3|Analitik|Analytical|Mente analítica|Esprit d'analyse|Analytisch|Mente analitica|善于分析|Аналитический ум|विश्लेषणात्मक|分析的
-td3|Mini oyunlar kolaylaşır, mantıklı sözler daha etkilidir.|Mini-games are easier and logical arguments work better.|Los minijuegos son más fáciles y la lógica convence más.|Les mini-jeux sont plus faciles et la logique convainc mieux.|Minispiele sind leichter, Logik überzeugt besser.|I minigiochi sono più facili e la logica convince di più.|小游戏更容易，讲道理更有效。|Мини-игры легче, а логика убедительнее.|मिनी-गेम आसान, और तर्क ज़्यादा असरदार।|ミニゲームが楽になり、論理の説得が効きやすい。
+td3|Küçük oyunlarda işiniz kolaylaşır, mantığa dayanan sözleriniz daha etkili olur.|Mini-games are easier and logical arguments work better.|Los minijuegos son más fáciles y la lógica convence más.|Les mini-jeux sont plus faciles et la logique convainc mieux.|Minispiele sind leichter, Logik überzeugt besser.|I minigiochi sono più facili e la logica convince di più.|小游戏更容易，讲道理更有效。|Мини-игры легче, а логика убедительнее.|मिनी-गेम आसान, और तर्क ज़्यादा असरदार।|ミニゲームが楽になり、論理の説得が効きやすい。
 tr4|Empatik|Empathetic|Empatía|Empathie|Einfühlsam|Empatia|善解人意|Эмпатия|सहानुभूति|共感力
-td4|Bağlar daha hızlı güçlenir.|Bonds grow faster.|Los lazos crecen más rápido.|Les liens se renforcent plus vite.|Bindungen wachsen schneller.|I legami crescono più in fretta.|感情升温更快。|Отношения крепнут быстрее.|रिश्ते तेज़ी से गहरे होते हैं।|絆が早く深まる。
+td4|İnsanlarla daha çabuk yakınlaşırsınız.|Bonds grow faster.|Los lazos crecen más rápido.|Les liens se renforcent plus vite.|Bindungen wachsen schneller.|I legami crescono più in fretta.|感情升温更快。|Отношения крепнут быстрее.|रिश्ते तेज़ी से गहरे होते हैं।|絆が早く深まる。
 tr5|Esprili|Witty|Sentido del humor|Sens de l'humour|Humorvoll|Spiritoso|幽默|Чувство юмора|हाज़िरजवाब|ユーモア
-td5|Neşe daha yavaş azalır, şakalar daha etkilidir.|Joy drops more slowly and jokes work better.|La alegría baja más despacio y las bromas funcionan mejor.|La joie baisse moins vite et les blagues marchent mieux.|Die Freude sinkt langsamer, Witze wirken besser.|La gioia cala più lentamente e le battute funzionano meglio.|快乐下降更慢，笑话更有效。|Радость тает медленнее, шутки действуют лучше.|ख़ुशी धीरे घटती है, मज़ाक ज़्यादा असर करते हैं।|楽しさが減りにくく、冗談が効きやすい。
+td5|Neşeniz daha yavaş azalır, şakalarınız daha etkili olur.|Joy drops more slowly and jokes work better.|La alegría baja más despacio y las bromas funcionan mejor.|La joie baisse moins vite et les blagues marchent mieux.|Die Freude sinkt langsamer, Witze wirken besser.|La gioia cala più lentamente e le battute funzionano meglio.|快乐下降更慢，笑话更有效。|Радость тает медленнее, шутки действуют лучше.|ख़ुशी धीरे घटती है, मज़ाक ज़्यादा असर करते हैं।|楽しさが減りにくく、冗談が効きやすい。
 tr6|Planlı|Organised|Organización|Sens de l'organisation|Gut organisiert|Organizzato|有条理|Организованность|योजनाबद्ध|計画的
-td6|Araştırma işleri %20 daha kısa sürer.|Research work takes 20% less time.|La investigación lleva un 20% menos de tiempo.|La recherche prend 20 % de temps en moins.|Forschungsarbeit dauert 20 % kürzer.|La ricerca richiede il 20% di tempo in meno.|研究工作耗时减少20%。|Научная работа занимает на 20% меньше времени.|शोध कार्य में 20% कम समय लगता है।|研究作業の時間が20％短い。
+td6|Araştırma işlerini %20 daha kısa sürede bitirirsiniz.|Research work takes 20% less time.|La investigación lleva un 20% menos de tiempo.|La recherche prend 20 % de temps en moins.|Forschungsarbeit dauert 20 % kürzer.|La ricerca richiede il 20% di tempo in meno.|研究工作耗时减少20%。|Научная работа занимает на 20% меньше времени.|शोध कार्य में 20% कम समय लगता है।|研究作業の時間が20％短い。
 tr7|Son dakikacı|Procrastinator|Dejar todo para el final|Dernière minute|Aufschieber|Ultimo minuto|拖延症|Прокрастинация|आख़िरी घड़ी वाला|先延ばし
-td7|Son iki gün çok hızlı çalışır, öncesinde biraz yavaştır.|Very fast on the last two days, a bit slow before that.|Muy rápido los dos últimos días, algo lento antes.|Très rapide les deux derniers jours, un peu lent avant.|An den letzten zwei Tagen sehr schnell, vorher etwas langsam.|Velocissimo negli ultimi due giorni, un po' lento prima.|最后两天飞快，之前稍慢。|Последние два дня работа летит, до этого идёт медленнее.|आख़िरी दो दिन बहुत तेज़, उससे पहले थोड़ा धीमा।|最後の2日はとても速く、それまでは少し遅い。
+td7|Son iki gün çok hızlı çalışırsınız, daha önceki günlerde biraz yavaşsınızdır.|Very fast on the last two days, a bit slow before that.|Muy rápido los dos últimos días, algo lento antes.|Très rapide les deux derniers jours, un peu lent avant.|An den letzten zwei Tagen sehr schnell, vorher etwas langsam.|Velocissimo negli ultimi due giorni, un po' lento prima.|最后两天飞快，之前稍慢。|Последние два дня работа летит, до этого идёт медленнее.|आख़िरी दो दिन बहुत तेज़, उससे पहले थोड़ा धीमा।|最後の2日はとても速く、それまでは少し遅い。
 tr8|Kahve tutkunu|Coffee lover|Pasión por el café|Passion café|Kaffeeliebe|Amante del caffè|咖啡控|Кофеман|कॉफ़ी प्रेमी|コーヒー好き
-td8|Kahve çok daha fazla enerji verir.|Coffee gives much more energy.|El café da mucha más energía.|Le café donne bien plus d'énergie.|Kaffee gibt viel mehr Energie.|Il caffè dà molta più energia.|咖啡补充更多精力。|Кофе даёт гораздо больше энергии.|कॉफ़ी से कहीं ज़्यादा ऊर्जा मिलती है।|コーヒーの回復量が大きい。
+td8|Kahveden çok daha fazla enerji alırsınız.|Coffee gives much more energy.|El café da mucha más energía.|Le café donne bien plus d'énergie.|Kaffee gibt viel mehr Energie.|Il caffè dà molta più energia.|咖啡补充更多精力。|Кофе даёт гораздо больше энергии.|कॉफ़ी से कहीं ज़्यादा ऊर्जा मिलती है।|コーヒーの回復量が大きい。
 tr9|Sportif|Sporty|Vida deportiva|Sportif|Sportlich|Sportivo|爱运动|Спортивность|खेल-कूद|スポーツ好き
-td9|Daha hızlı yürür, bisiklet yormaz.|Walks faster and cycling is not tiring.|Camina más rápido y la bici no cansa.|Marche plus vite et le vélo ne fatigue pas.|Geht schneller, Radfahren ermüdet nicht.|Cammina più veloce e la bici non stanca.|走得更快，骑车不累。|Ходьба быстрее, велосипед не утомляет.|तेज़ चलना, साइकिल से थकान नहीं।|歩くのが速く、自転車で疲れない。
-tr10|Hayvan dostu|Animal lover|Amor por los animales|Ami des animaux|Tierlieb|Amico degli animali|爱动物|Любовь к животным|पशु प्रेमी|動物好き
-td10|Hayvanları sevmek her gün fikir ve neşe verir.|Petting animals gives an idea and joy every day.|Acariciar animales da una idea y alegría cada día.|Caresser les animaux donne une idée et de la joie chaque jour.|Tiere streicheln bringt täglich eine Idee und Freude.|Accarezzare gli animali dà un'idea e gioia ogni giorno.|每天抚摸动物可获得灵感和快乐。|Ласка животных каждый день даёт идею и радость.|जानवरों को सहलाने से रोज़ एक विचार और ख़ुशी मिलती है।|動物をなでると毎日アイデアと楽しさを得る。
+td9|Daha hızlı yürürsünüz, bisiklet sizi yormaz.|Walks faster and cycling is not tiring.|Camina más rápido y la bici no cansa.|Marche plus vite et le vélo ne fatigue pas.|Geht schneller, Radfahren ermüdet nicht.|Cammina più veloce e la bici non stanca.|走得更快，骑车不累。|Ходьба быстрее, велосипед не утомляет.|तेज़ चलना, साइकिल से थकान नहीं।|歩くのが速く、自転車で疲れない。
+tr10|Hayvansever|Animal lover|Amor por los animales|Ami des animaux|Tierlieb|Amico degli animali|爱动物|Любовь к животным|पशु प्रेमी|動物好き
+td10|Hayvanları sevdikçe her gün yeni bir fikir ve neşe kazanırsınız.|Petting animals gives an idea and joy every day.|Acariciar animales da una idea y alegría cada día.|Caresser les animaux donne une idée et de la joie chaque jour.|Tiere streicheln bringt täglich eine Idee und Freude.|Accarezzare gli animali dà un'idea e gioia ogni giorno.|每天抚摸动物可获得灵感和快乐。|Ласка животных каждый день даёт идею и радость.|जानवरों को सहलाने से रोज़ एक विचार और ख़ुशी मिलती है।|動物をなでると毎日アイデアと楽しさを得る。
 tr11|Girişimci|Entrepreneurial|Espíritu emprendedor|Esprit d'entreprise|Unternehmergeist|Spirito imprenditoriale|有商业头脑|Предприимчивость|उद्यमी|起業家気質
-td11|İşte %30 fazla kazanç, tekliflerde daha çok etki.|30% more income in business and better offers.|30% más ingresos en el negocio y mejores ofertas.|30 % de revenus en plus et des offres plus convaincantes.|30 % mehr Einnahmen, Angebote überzeugen besser.|30% di incassi in più e offerte più convincenti.|生意收入多30%，开条件更有说服力。|На 30% больше дохода, предложения убедительнее.|व्यापार में 30% ज़्यादा कमाई, प्रस्ताव ज़्यादा असरदार।|商売の収入が30％増え、提案が効きやすい。
+td11|Ticaretten %30 daha fazla kazanırsınız, teklifleriniz daha etkili olur.|30% more income in business and better offers.|30% más ingresos en el negocio y mejores ofertas.|30 % de revenus en plus et des offres plus convaincantes.|30 % mehr Einnahmen, Angebote überzeugen besser.|30% di incassi in più e offerte più convincenti.|生意收入多30%，开条件更有说服力。|На 30% больше дохода, предложения убедительнее.|व्यापार में 30% ज़्यादा कमाई, प्रस्ताव ज़्यादा असरदार।|商売の収入が30％増え、提案が効きやすい。
 cr_fam|Evdekiler|At home|En casa|À la maison|Zu Hause|A casa|家里人|Дома|घर पर|家にいる人
 ft0|Eş ve çocuk|Partner and child|Pareja y peque|Conjoint et enfant|Partner und Kind|Partner e bimbo|伴侣和孩子|Супруги и ребёнок|जीवनसाथी और बच्चा|パートナーと子ども
 ft1|Anne ve baba|Mum and dad|Mamá y papá|Maman et papa|Mama und Papa|Mamma e papà|妈妈和爸爸|Мама и папа|माँ और पिता|お母さんとお父さん
@@ -118,13 +118,13 @@ fam3_1|Ev arkadaşınız Sam|Your housemate Sam|Sam, del piso|Sam, de la coloc|S
 cr_pet|Evcil hayvan|Pet|Mascota|Animal|Haustier|Animale|宠物|Питомец|पालतू|ペット
 pet_no|Yok|None|Ninguna|Aucun|Keins|Nessuno|没有|Нет|नहीं|なし
 df_title|Zorluk düzeyi|Difficulty|Dificultad|Difficulté|Schwierigkeit|Difficoltà|难度|Сложность|कठिनाई|難易度
-df_d|Beş gününüz var: 27, 28, 29, 30 ve 31 Aralık. Araştırmayı da insanları da ihmal etmeden meydandaki kutlamaya yetişiniz.|You have five days, 27 to 31 December. Take care of your research and your people, and reach the celebration in the square in time.|Tienes cinco días, del 27 al 31 de diciembre. Cuida tu investigación y a tu gente, y llega a tiempo a la fiesta de la plaza.|Vous avez cinq jours, du 27 au 31 décembre. Prenez soin de vos recherches et de vos proches, et arrivez à temps à la fête sur la place.|Du hast fünf Tage, vom 27. bis 31. Dezember. Kümmere dich um Forschung und Menschen und komm rechtzeitig zur Feier auf dem Platz.|Hai cinque giorni, dal 27 al 31 dicembre. Prenditi cura della ricerca e delle persone, e arriva in tempo alla festa in piazza.|你有五天时间：12月27日到31日。兼顾研究和身边的人，准时赶到广场上的庆祝会。|У вас пять дней, с 27 по 31 декабря. Не забывайте ни о науке, ни о людях и успейте на праздник на площади.|आपके पास पाँच दिन हैं, 27 से 31 दिसंबर। शोध और लोगों, दोनों का ध्यान रखते हुए चौक के जश्न में समय पर पहुँचें।|12月27日から31日までの5日間。研究も人とのつながりも大切に、広場のお祝いに間に合おう。
+df_d|Yeni yıla beş gün var. Araştırmanızı da sevdiklerinizi de ihmal etmeden 31 Aralık gecesi meydandaki kutlamaya yetişiniz.|You have five days, 27 to 31 December. Take care of your research and your people, and reach the celebration in the square in time.|Tienes cinco días, del 27 al 31 de diciembre. Cuida tu investigación y a tu gente, y llega a tiempo a la fiesta de la plaza.|Vous avez cinq jours, du 27 au 31 décembre. Prenez soin de vos recherches et de vos proches, et arrivez à temps à la fête sur la place.|Du hast fünf Tage, vom 27. bis 31. Dezember. Kümmere dich um Forschung und Menschen und komm rechtzeitig zur Feier auf dem Platz.|Hai cinque giorni, dal 27 al 31 dicembre. Prenditi cura della ricerca e delle persone, e arriva in tempo alla festa in piazza.|你有五天时间：12月27日到31日。兼顾研究和身边的人，准时赶到广场上的庆祝会。|У вас пять дней, с 27 по 31 декабря. Не забывайте ни о науке, ни о людях и успейте на праздник на площади.|आपके पास पाँच दिन हैं, 27 से 31 दिसंबर। शोध और लोगों, दोनों का ध्यान रखते हुए चौक के जश्न में समय पर पहुँचें।|12月27日から31日までの5日間。研究も人とのつながりも大切に、広場のお祝いに間に合おう。
 df0|Kolay|Easy|Fácil|Facile|Leicht|Facile|简单|Легко|आसान|やさしい
 df1|Orta|Medium|Medio|Moyen|Mittel|Medio|中等|Средне|मध्यम|ふつう
 df2|Zor|Hard|Difícil|Difficile|Schwer|Difficile|困难|Сложно|कठिन|むずかしい
-dd0|Saat sakin akar, insanlar kolay ikna olur.|The clock is calm and people are easy to persuade.|El reloj va tranquilo y la gente se deja convencer.|L'horloge est calme et on se laisse convaincre.|Die Uhr läuft ruhig, Leute sind leicht zu überzeugen.|L'orologio è calmo e la gente si convince facilmente.|时间从容，人们容易被说服。|Время идёт спокойно, людей легко убедить.|समय धीरे चलता है, लोग आसानी से मान जाते हैं।|時間はゆったり、人も説得しやすい。
-dd1|Dengeli tempo. Plan yapan rahat eder.|A balanced pace. Planning pays off.|Ritmo equilibrado. Planificar ayuda.|Un rythme équilibré. Planifier paie.|Ausgewogenes Tempo. Planung lohnt sich.|Ritmo equilibrato. Pianificare conviene.|节奏适中，有计划就轻松。|Ровный темп. Планирование окупается.|संतुलित गति। योजना बनाने वाले चैन से रहते हैं।|ほどよいペース。計画すれば楽になる。
-dd2|Beş görevin tamamı gerekir, saat hızlı akar, enerji çabuk biter.|All five tasks count, the clock is fast and energy runs out quickly.|Cuentan las cinco tareas, el reloj vuela y la energía se agota pronto.|Les cinq tâches comptent, l'horloge file et l'énergie s'épuise vite.|Alle fünf Aufgaben zählen, die Uhr rennt, die Energie ist schnell weg.|Contano tutti e cinque i compiti, l'orologio corre e l'energia finisce presto.|五个任务都要完成，时间飞快，精力消耗大。|Нужны все пять задач, время летит, силы быстро кончаются.|पाँचों कार्य ज़रूरी, समय तेज़, ऊर्जा जल्दी ख़त्म।|5つのタスクすべてが必要。時間は速く、体力もすぐ減る。
+dd0|Zaman yavaş akar, insanlar kolay ikna olur.|The clock is calm and people are easy to persuade.|El reloj va tranquilo y la gente se deja convencer.|L'horloge est calme et on se laisse convaincre.|Die Uhr läuft ruhig, Leute sind leicht zu überzeugen.|L'orologio è calmo e la gente si convince facilmente.|时间从容，人们容易被说服。|Время идёт спокойно, людей легко убедить.|समय धीरे चलता है, लोग आसानी से मान जाते हैं।|時間はゆったり、人も説得しやすい。
+dd1|Tempo dengelidir. Plan yapan rahat eder.|A balanced pace. Planning pays off.|Ritmo equilibrado. Planificar ayuda.|Un rythme équilibré. Planifier paie.|Ausgewogenes Tempo. Planung lohnt sich.|Ritmo equilibrato. Pianificare conviene.|节奏适中，有计划就轻松。|Ровный темп. Планирование окупается.|संतुलित गति। योजना बनाने वाले चैन से रहते हैं।|ほどよいペース。計画すれば楽になる。
+dd2|Beş görevin de bitmesi gerekir. Zaman hızlı akar, enerji çabuk tükenir.|All five tasks count, the clock is fast and energy runs out quickly.|Cuentan las cinco tareas, el reloj vuela y la energía se agota pronto.|Les cinq tâches comptent, l'horloge file et l'énergie s'épuise vite.|Alle fünf Aufgaben zählen, die Uhr rennt, die Energie ist schnell weg.|Contano tutti e cinque i compiti, l'orologio corre e l'energia finisce presto.|五个任务都要完成，时间飞快，精力消耗大。|Нужны все пять задач, время летит, силы быстро кончаются.|पाँचों कार्य ज़रूरी, समय तेज़, ऊर्जा जल्दी ख़त्म।|5つのタスクすべてが必要。時間は速く、体力もすぐ減る。
 # --- places ---
 ar_mahalle|Mahalle|Neighbourhood|Barrio|Quartier|Wohnviertel|Quartiere|社区|Район|मोहल्ला|住宅街
 ar_kampus|Kampüs|Campus|Campus|Campus|Campus|Campus|校园|Кампус|परिसर|キャンパス
@@ -145,12 +145,12 @@ pl_cabin|Göl evi|Lake cabin|Cabaña del lago|Chalet du lac|Hütte am See|Baita 
 # --- actions ---
 a_exit|Çıkış|Exit|Salir|Sortie|Ausgang|Uscita|出口|Выход|बाहर|出口
 a_rest|Bankta dinlen|Rest on the bench|Descansar en el banco|Se reposer sur le banc|Auf der Bank ausruhen|Riposa sulla panchina|在长椅上休息|Отдохнуть на скамейке|बेंच पर आराम|ベンチで休む
-a_relax|Masada soluklan|Take a break at a table|Un respiro en la mesa|Faire une pause à table|Am Tisch durchatmen|Una pausa al tavolo|坐下歇一会儿|Передышка за столиком|मेज़ पर सुस्ताएँ|テーブルで一息
+a_relax|Masada biraz soluklan|Take a break at a table|Un respiro en la mesa|Faire une pause à table|Am Tisch durchatmen|Una pausa al tavolo|坐下歇一会儿|Передышка за столиком|मेज़ पर सुस्ताएँ|テーブルで一息
 a_board|İlan panosu|Notice board|Tablón de anuncios|Panneau d'affichage|Schwarzes Brett|Bacheca|公告栏|Доска объявлений|सूचना पट्ट|掲示板
 a_skate|Buz pateni|Ice skating|Patinar sobre hielo|Patin à glace|Schlittschuhlaufen|Pattinaggio|滑冰|Катание на коньках|आइस स्केटिंग|アイススケート
 a_tree|Yılbaşı ağacı|New Year tree|Árbol de Año Nuevo|Sapin du Nouvel An|Neujahrsbaum|Albero di Capodanno|新年树|Новогодняя ёлка|नए साल का पेड़|年越しツリー
 a_fire|Ateşin başında ısın|Warm up by the fire|Calentarse junto al fuego|Se réchauffer au feu|Am Feuer aufwärmen|Scaldati al fuoco|围火取暖|Погреться у костра|आग तापें|たき火で温まる
-a_view|İskeleden göle bak|Look at the lake|Mirar el lago|Regarder le lac|Auf den See schauen|Guarda il lago|眺望湖面|Посмотреть на озеро|झील निहारें|桟橋から湖を眺める
+a_view|İskeleden gölü seyret|Look at the lake|Mirar el lago|Regarder le lac|Auf den See schauen|Guarda il lago|眺望湖面|Посмотреть на озеро|झील निहारें|桟橋から湖を眺める
 a_snack|Buzdolabı|Fridge|Nevera|Réfrigérateur|Kühlschrank|Frigorifero|冰箱|Холодильник|फ़्रिज|冷蔵庫
 a_dinner|Aile sofrası|Family table|Mesa familiar|Table familiale|Familientisch|Tavola di famiglia|家庭餐桌|Семейный стол|परिवार की मेज़|家族の食卓
 a_deco|Ağacı süsle|Decorate the tree|Decorar el árbol|Décorer le sapin|Baum schmücken|Addobba l'albero|装饰新年树|Нарядить ёлку|पेड़ सजाएँ|ツリーを飾る
@@ -167,16 +167,16 @@ a_order|Tezgâh|Counter|Barra|Comptoir|Theke|Bancone|柜台|Прилавок|क
 a_stars|Teleskop|Telescope|Telescopio|Télescope|Teleskop|Telescopio|望远镜|Телескоп|दूरबीन|望遠鏡
 a_snowman|Kardan adam yap|Build a snowman|Hacer un muñeco de nieve|Faire un bonhomme de neige|Schneemann bauen|Fai un pupazzo di neve|堆雪人|Слепить снеговика|स्नोमैन बनाएँ|雪だるまを作る
 a_pet|Sev|Pet|Acariciar|Caresser|Streicheln|Accarezza|摸摸|Погладить|सहलाएँ|なでる
-lf_light|Işıkların yanması|Tree lighting|Encendido del árbol|Illumination du sapin|Lichter am Baum|Accensione dell'albero|点灯仪式|Зажжение огней|रोशनी समारोह|ツリー点灯
+lf_light|Işık töreni|Tree lighting|Encendido del árbol|Illumination du sapin|Lichter am Baum|Accensione dell'albero|点灯仪式|Зажжение огней|रोशनी समारोह|ツリー点灯
 # --- vehicles ---
 v_car|Araba|Car|Coche|Voiture|Auto|Auto|汽车|Машина|कार|車
 v_taxi|Taksi|Taxi|Taxi|Taxi|Taxi|Taxi|出租车|Такси|टैक्सी|タクシー
 v_bus|Otobüs|Bus|Autobús|Bus|Bus|Autobus|公交车|Автобус|बस|バス
 v_bike|Bisiklet|Bicycle|Bicicleta|Vélo|Fahrrad|Bicicletta|自行车|Велосипед|साइकिल|自転車
 v_walk|Yürüyerek|On foot|A pie|À pied|Zu Fuß|A piedi|步行|Пешком|पैदल|徒歩
-tv_carbroken|Akü bitik. Arabanın yanına gidiniz.|The battery is dead. Go to the car.|La batería está muerta. Ve al coche.|La batterie est à plat. Allez à la voiture.|Batterie leer. Geh zum Auto.|La batteria è scarica. Vai all'auto.|电瓶没电了，去车旁看看。|Аккумулятор сел. Подойдите к машине.|बैटरी ख़त्म है। कार के पास जाएँ।|バッテリー切れです。車のところへ。
-tv_nocar|Araba burada değil.|The car is not here.|El coche no está aquí.|La voiture n'est pas ici.|Das Auto steht nicht hier.|L'auto non è qui.|车不在这里。|Машины здесь нет.|कार यहाँ नहीं है।|車はここにありません。
-tv_storm|Fırtına nedeniyle kapalı.|Closed because of the storm.|Cerrado por la tormenta.|Fermé à cause de la tempête.|Wegen des Sturms eingestellt.|Fermo per la bufera.|因暴风雪停运。|Не работает из-за метели.|तूफ़ान के कारण बंद।|吹雪のため休止中。
+tv_carbroken|Arabanın aküsü bitmiş. Önce arabanın yanına gidiniz.|The battery is dead. Go to the car.|La batería está muerta. Ve al coche.|La batterie est à plat. Allez à la voiture.|Batterie leer. Geh zum Auto.|La batteria è scarica. Vai all'auto.|电瓶没电了，去车旁看看。|Аккумулятор сел. Подойдите к машине.|बैटरी ख़त्म है। कार के पास जाएँ।|バッテリー切れです。車のところへ。
+tv_nocar|Arabanız burada değil.|The car is not here.|El coche no está aquí.|La voiture n'est pas ici.|Das Auto steht nicht hier.|L'auto non è qui.|车不在这里。|Машины здесь нет.|कार यहाँ नहीं है।|車はここにありません。
+tv_storm|Fırtına nedeniyle hizmet dışı.|Closed because of the storm.|Cerrado por la tormenta.|Fermé à cause de la tempête.|Wegen des Sturms eingestellt.|Fermo per la bufera.|因暴风雪停运。|Не работает из-за метели.|तूफ़ान के कारण बंद।|吹雪のため休止中。
 tv_nobus|Bu saatte otobüs yok.|No buses at this hour.|No hay autobuses a esta hora.|Pas de bus à cette heure.|Um diese Zeit fährt kein Bus.|A quest'ora non ci sono bus.|这个时间没有公交车。|В это время автобусы не ходят.|इस समय बस नहीं है।|この時間はバスがありません。
-tv_stop|Durağa gitmeniz gerekir.|You need to be at the bus stop.|Tienes que estar en la parada.|Il faut être à l'arrêt.|Du musst an der Haltestelle sein.|Devi essere alla fermata.|需要先走到公交站。|Нужно подойти к остановке.|आपको बस स्टॉप पर जाना होगा।|バス停へ行く必要があります。
+tv_stop|Önce durağa gitmeniz gerekir.|You need to be at the bus stop.|Tienes que estar en la parada.|Il faut être à l'arrêt.|Du musst an der Haltestelle sein.|Devi essere alla fermata.|需要先走到公交站。|Нужно подойти к остановке.|आपको बस स्टॉप पर जाना होगा।|バス停へ行く必要があります。
 tv_nobike|Önce bisiklet kiralayınız.|Rent a bicycle first.|Primero alquila una bici.|Louez d'abord un vélo.|Leih dir zuerst ein Rad.|Prima noleggia una bici.|请先租一辆自行车。|Сначала возьмите велосипед напрокат.|पहले साइकिल किराए पर लें।|先に自転車を借りてください。

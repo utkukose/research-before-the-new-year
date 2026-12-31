@@ -62,7 +62,7 @@ The town has four areas: The neighbourhood, the campus, the square and the lake.
 
 Some work is a small game of skill, and unexpected news may arrive during the day. A small business can be run next to the research. It pays, but it strains the time. Money is only one of the gains: Ideas, data, reputation, joy and friendship count as well.
 
-The game also has guest stars from real life. Gamze, the wife of the author, walks Oscar the toy poodle by the lake and in the square, and she can be invited to the celebration. Minnoş the three-legged cat lives in the town as well.
+The game also has guest stars from real life. Gamze, the wife and research partner of the author, is a health tourism researcher. She works on her own paper in the library, can join the project of the player as a co-investigator and can write a joint paper with the player. She also walks Oscar the toy poodle by the lake and in the square. Minnoş the three-legged cat lives in the town as well.
 
 This page does not give away how the game is solved, and neither does the guide inside the game. Discovering it is part of the play.
 
@@ -188,7 +188,7 @@ Kasabada dört bölge vardır: Mahalle, kampüs, meydan ve göl. Birçok kapın�
 
 Bazı işler küçük birer beceri oyunudur. Gün içinde beklenmedik haberler de gelebilir. Araştırmanın yanında küçük bir iş kurmak da mümkündür. Bunun bir kazancı vardır, ama zamanı zorlar. Oyunda kazanılan tek şey para değildir: Fikir, veri, itibar, neşe ve dostluk da hesaba katılmaktadır.
 
-Oyunda gerçek hayattan konuk oyuncular da vardır. Yazarın eşi Gamze, toy poodle Oscar'ı göl kıyısında ve meydanda gezdirir ve kutlamaya davet edilebilir. Üç ayaklı kedi Minnoş da bu kasabada yaşar.
+Oyunda gerçek hayattan konuk oyuncular da vardır. Yazarın eşi ve araştırma ortağı Gamze, sağlık turizmi alanında çalışan bir araştırmacıdır. Gamze kütüphanede kendi makalesini yazar, oyuncunun projesine ortak araştırmacı olarak katılabilir ve oyuncuyla birlikte ortak bir makale hazırlayabilir. Toy poodle Oscar'ı göl kıyısında ve meydanda gezdiren de odur. Üç ayaklı kedi Minnoş da bu kasabada yaşar.
 
 Bu sayfa da oyunun içindeki rehber de oyunun nasıl çözüleceğini söylemez. Bunu keşfetmek oyunun bir parçasıdır.
 

@@ -16,7 +16,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-VER = '1.2'
+VER = '1.3'
 LANGS = ['tr', 'en', 'es', 'fr', 'de', 'it', 'zh', 'ru', 'hi', 'ja']
 PAGES = 'https://utkukose.github.io/research-before-the-new-year/'  # address of the game
 API = 'https://www.utkukose.com/newyear/api.php'                      # shared leaderboard and visitor counter
