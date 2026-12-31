@@ -166,80 +166,80 @@ Thanks are due to everyone who waits with dinner while one more paragraph is bei
 
 # Türkçe
 
-*Bu oyun, aralık ayının son haftasında hâlâ "bir paragraf daha" diyen herkes için hazırlanmış küçük bir yeni yıl hediyesidir. 2027 yılının sağlık, anlayışlı hakemler, uslu duran veriler ve sevdiklerinizle geçecek bol bol akşam getirmesi dileğiyle.* 🎁
+*Bu oyun, aralık ayının son haftasında hâlâ "bir paragraf daha" diyen herkese küçük bir yeni yıl hediyesidir. 2027 yılının sağlık, anlayışlı hakemler, söz dinleyen veriler ve sevdiklerinizle geçireceğiniz bol bol akşam getirmesi dileğiyle.* 🎁
 
-**İlk sürüm: Aralık 2026.** Tarayıcıda açılan, yaklaşık 20-40 dakika süren, on dilde oynanan bir piksel rol yapma oyunudur. Telefonda, tablette ve bilgisayarda çalışmaktadır.
+**İlk sürüm: Aralık 2026.** Research Before the New Year, tarayıcıda açılan ve on dilde oynanabilen piksel tarzı bir rol yapma oyunudur. Bir oyun yaklaşık 20-40 dakika sürer. Oyun telefonda, tablette ve bilgisayarda oynanabilmektedir.
 
 **Anahtar kelimeler:** piksel oyun, rol yapma oyunu, tarayıcı oyunu, yeni yıl, yılbaşı, araştırma, akademi, iş-yaşam dengesi, çok dilli oyun, skor tablosu
 
 ## Oyun hakkında
 
-Takvim 27 Aralık sabahını gösterir. Masada yarım kalan araştırmalar, dışarıda ise bekleyen koca bir dünya vardır. Oyuncu kendi karakterini tasarlar, araştırma görevleri üzerinde çalışır, meslektaşlarından yardım ister ve insanları kutlamaya katılmaya ikna eder. Amacı, 31 Aralık gecesi saat on ikiyi vurmadan kasaba meydanındaki ağacın altında, ailesinin ve dostlarının yanında olmaktır. Zamanında yetişemeyen oyuncu oyunu kaybeder.
+Günlerden 27 Aralık'tır. Masada yarım kalmış araştırmalar, dışarıda ise bekleyen koca bir dünya vardır. Oyuncu önce kendi karakterini tasarlar. Ardından bir yandan araştırma görevlerini tamamlamaya, bir yandan da meslektaşlarını, komşularını ve ailesini yılbaşı kutlamasında bir araya getirmeye çalışır. Amaç, 31 Aralık gecesi saat on ikiyi vurmadan kasaba meydanındaki ağacın altına yetişmek ve yeni yıla sevdikleriyle birlikte girmektir. Zamanında yetişemeyen oyuncu oyunu kaybeder.
 
-Oyunun mesajı yalındır: Araştırma önemlidir ve yapılmalıdır, ama araştırmanın dışında da gerçek bir dünya olmalıdır ve orada bekleyen insanlar vardır. Bu nedenle yüksek bir puan için yalnızca görevleri bitirmek yetmez.
+Oyunun mesajı sadedir: Araştırma önemlidir ve yapılmalıdır, ancak araştırmanın dışında da gerçek bir dünya vardır ve o dünyada bizi bekleyen insanlar bulunmaktadır. Bu nedenle yüksek puan almak için yalnızca görevleri bitirmek yeterli değildir.
 
 <p align="center"><img src="docs/images/square-tr.png" width="820" alt="30 Aralık akşamı meydan: Işıklı ağaç, buz pisti ve gezinen insanlar"></p>
 
-*30 Aralık akşamı meydan.* Günler ilerledikçe kasaba ışıklarla dolmaktadır. Aynı sokak sabah, akşam ve gece başka görünür.
+*30 Aralık akşamı meydan.* Yılbaşı yaklaştıkça kasaba ışıklarla süslenmektedir. Aynı sokak sabah başka, akşam başka, gece bambaşka görünür.
 
-## Oyuncuyu neler beklemektedir?
+## Oyunda neler var?
 
-Kasabada dört bölge vardır: Mahalle, kampüs, meydan ve göl. Birçok kapının ardında laboratuvar, kütüphane, amfi ya da kafe gibi ayrı bir mekân bulunmaktadır. Kasabada on iki kişi kendi gününü yaşar. Bu kişilerin bir bölümü öğrenci, bir bölümü öğretim üyesi, bir bölümü ise komşudur ve her biri başka bir yolla ikna olur. Oyuncu otobüsle, bisikletle, taksiyle, arabayla ya da yürüyerek yolculuk yapar. Hava da her gün aynı kalmaz.
+Kasabada dört bölge vardır: Mahalle, kampüs, meydan ve göl kıyısı. Laboratuvar, kütüphane, amfi ve kafe gibi birçok mekânın içine de girilebilir. Oyuncu kasabada on iki kişiyle tanışır. Aralarında öğrencilerin, öğretim üyelerinin ve komşuların bulunduğu bu kişilerin her biri farklı bir yolla ikna olur. Bir yere otobüsle, bisikletle, taksiyle, arabayla ya da yürüyerek gidilebilir. Hava her gün aynı olmadığı için planı buna göre yapmakta yarar vardır.
 
-Bazı işler küçük birer beceri oyunudur. Gün içinde beklenmedik haberler de gelebilir. Araştırmanın yanında küçük bir iş kurmak da mümkündür. Bunun bir kazancı vardır, ama zamanı zorlar. Oyunda kazanılan tek şey para değildir: Fikir, veri, itibar, neşe ve dostluk da hesaba katılmaktadır.
+Bazı işler küçük beceri oyunlarıyla tamamlanır, gün içinde beklenmedik haberler de gelebilir. Dileyen oyuncu, araştırmanın yanında küçük bir iş de kurabilir. Bu iş para kazandırır, ama zamanı ve enerjiyi zorlar. Oyundaki tek kazanç para değildir: Fikir, veri, itibar, neşe ve dostluk da en az para kadar değerlidir.
 
-Oyunda gerçek hayattan konuk oyuncular da vardır. Yazarın eşi ve araştırma ortağı Gamze, sağlık turizmi alanında çalışan bir araştırmacıdır. Gamze kütüphanede kendi makalesini yazar, oyuncunun projesine ortak araştırmacı olarak katılabilir ve oyuncuyla birlikte ortak bir makale hazırlayabilir. Toy poodle Oscar'ı göl kıyısında ve meydanda gezdiren de odur. Üç ayaklı kedi Minnoş da bu kasabada yaşar.
+Oyunda gerçek hayattan konuk oyuncular da yer almaktadır. Yazarın eşi ve araştırma arkadaşı Gamze, sağlık turizmi alanında çalışan bir araştırmacıdır. Oyuncu, Gamze ile kütüphanede ortak bir makale yazabilir ve onu projesine ortak araştırmacı olarak davet edebilir. Köpekleri Oscar'ı göl kıyısında ve meydanda gezdiren de Gamze'dir. Üç ayaklı kedi Minnoş da kasabanın sakinlerindendir.
 
-Bu sayfa da oyunun içindeki rehber de oyunun nasıl çözüleceğini söylemez. Bunu keşfetmek oyunun bir parçasıdır.
+Bu sayfada da oyunun içindeki rehberde de çözüm anlatılmaz. Oyunun keyfi, çözümü kendi başına bulmaktadır.
 
 <p align="center">
 <img src="docs/images/campus-tr.png" width="410" alt="Karlı kampüste bisiklet sürüşü">
 <img src="docs/images/lake-tr.png" width="410" alt="Donmuş gölün kıyısında Gamze ile Oscar">
 </p>
 
-## Oyunun oynanışı
+## Oyun nasıl oynanır?
 
-Oyun, güncel bir tarayıcıda [utkukose.github.io/research-before-the-new-year](https://utkukose.github.io/research-before-the-new-year/?lang=tr) adresinden ya da [www.utkukose.com/newyear](https://www.utkukose.com/newyear) kısa adresinden açılır. Kurulum ve üyelik gerekmez. İlerleme, cihazdaki tarayıcıya kaydedildiği için oyuna daha sonra devam edilebilir.
+Oyun, güncel bir tarayıcıyla [utkukose.github.io/research-before-the-new-year](https://utkukose.github.io/research-before-the-new-year/?lang=tr) adresinden ya da [www.utkukose.com/newyear](https://www.utkukose.com/newyear) kısa adresinden açılabilir. Kurulum ve üyelik gerekmez. Oyun, cihazdaki tarayıcıya kaydedildiği için daha sonra kalınan yerden sürdürülebilir.
 
-**Alıştırma.** Bir dakikalık alıştırma yürümeyi, konuşmayı, telefonu ve haritayı oyunun kendi ekranında gösterir. İlk oyunda kendiliğinden başlar, istenirse atlanabilir ve başlık ekranından yeniden açılabilir. Alıştırma sürerken saat durur.
+**Alıştırma.** Yaklaşık bir dakika süren alıştırmada yürüme, konuşma, telefon ve harita, oyunun kendi ekranında gösterilmektedir. Alıştırma ilk oyunda otomatik olarak başlar, istenirse atlanabilir ve giriş ekranından yeniden açılabilir. Bu sırada oyundaki saat ilerlemez.
 
-**Oyun rehberi.** Başlık ekranında ve duraklatma menüsünde yer alan rehber üç bölümden oluşmaktadır: Oyunun amacı, oynanışı ve oyuncuyu bekleyenler.
+**Oyun rehberi.** Giriş ekranından ve duraklatma menüsünden açılan rehberde oyunun amacı, oynanışı ve oyunda karşılaşılabilecekler üç bölümde anlatılmaktadır.
 
-**Dokunmatik ekranlar.** Parmak sürüklendiğinde karakter yürür. Bir yere, kişiye ya da kapıya dokunulduğunda karakter oraya kendisi gider. Sağ altta beliren sarı düğme, yakında yapılabilecek eylemi gösterir.
+**Dokunmatik ekranlar.** Karakter, parmak ekranda sürüklenerek yürütülür. Bir yere, kişiye ya da kapıya dokunulduğunda ise karakter oraya kendisi gider. Yakında yapılabilecek bir şey olduğunda sağ altta sarı bir düğme belirir.
 
-**Klavye ve fare.** Karakter ok tuşlarıyla ya da W A S D ile yürür, E tuşu ile etkileşime girer. Q telefonu, açık havada M haritayı, Esc ise menüyü açar. Fareyle tıklamak da yeterlidir.
+**Klavye ve fare.** Karakter ok tuşlarıyla ya da W, A, S ve D tuşlarıyla yürütülür. E tuşu etkileşim, Q tuşu telefon, M tuşu harita, Esc tuşu ise menü içindir. Dileyen oyuncu bütün oyunu fareyle de oynayabilir.
 
-**iPhone.** Bağlantının Safari ya da başka bir tarayıcıda açılması gerekir. Oyun, Paylaş ve Ana Ekrana Ekle seçenekleriyle ana ekrana da eklenebilir. Sohbette gönderilen bir HTML dosyası iPhone'da yalnızca önizleme olarak açıldığı için dosya yerine bağlantının paylaşılması gerekir.
+**iPhone.** Bağlantının Safari ya da başka bir tarayıcıda açılması gerekir. Oyun, Paylaş menüsündeki Ana Ekrana Ekle seçeneğiyle ana ekrana da eklenebilir. Sohbet uygulamalarından gönderilen HTML dosyaları iPhone'da yalnızca önizleme olarak açılır. Bu yüzden dosya yerine bağlantının paylaşılması önerilir.
 
 <p align="center"><img src="docs/images/phone-start-tr.png" width="820" alt="Üç telefon ekranı: Karakter tasarımı, evde başlayan alıştırma ve kafedeki bir ikna konuşması"></p>
 
 ## Zorluk, puan ve unvanlar
 
-Kolay, orta ve zor olmak üzere üç düzey vardır. Düzey değiştiğinde saatin hızı, gereken görev ve davetli sayısı, başlangıçtaki para ve puan çarpanı da değişmektedir. Puanı araştırma, insanlar, neşe ve hayat, itibar, varış saati, iş ve bunların arasındaki denge belirler. Tamamlanan her oyunun sonunda beş unvandan biri kazanılır.
+Oyunun kolay, orta ve zor olmak üzere üç düzeyi vardır. Zamanın akış hızı, tamamlanması gereken görev sayısı, davetli sayısı, başlangıçtaki para ve puan çarpanı düzeye göre değişmektedir. Puan hesaplanırken araştırma, insanlar, neşe ve hayat, itibar, varış saati, varsa kurulan iş ve bunların arasındaki denge dikkate alınır. Kutlamaya yetişen oyuncu, oyunun sonunda beş unvandan birini kazanır.
 
 ## Skor tablosu ve ziyaretçiler
 
-Skor tablosunda iki grup vardır. Numaralı isimler, puanını göndermeyi seçen gerçek oyunculardır. Kar tanesi taşıyan isimler ise Atıfya, Dipnot Adaları ve Kahve Krallığı gibi hayali ülkelerden gelen kurgusal rakiplerdir. Her düzeyde yedi rakip bulunmaktadır. Sonuç ekranında kimin geride kaldığı ve sırada kimin olduğu görünür.
+Skor tablosunda iki grup yer alır. Numaralı isimler, puanını göndermeyi tercih eden gerçek oyunculardır. Yanında kar tanesi bulunan isimler ise Atıfya, Dipnot Adaları ve Kahve Krallığı gibi hayalî ülkelerden gelen kurgusal rakiplerdir. Her düzeyde yedi rakip vardır. Oyuncu, hangi rakipleri geçtiğini ve sırada kimin olduğunu sonuç ekranında görür.
 
-<p align="center"><img src="docs/images/phone-play-tr.png" width="820" alt="Üç telefon ekranı: Grafiklerle oynanan küçük oyun, hayali rakiplerin yer aldığı skor tablosu ve sonuç ekranı"></p>
+<p align="center"><img src="docs/images/phone-play-tr.png" width="820" alt="Üç telefon ekranı: Grafiklerle oynanan küçük oyun, hayalî rakiplerin yer aldığı skor tablosu ve sonuç ekranı"></p>
 
-GitHub Pages oyunu gösterebilir, ancak skor saklayamaz. Bu nedenle gerçek oyuncuların skorları ve ziyaretçi sayacı için yazarın web alanındaki küçük bir dosya, [`server/api.php`](server/api.php) kullanılmaktadır. Dosyaya ulaşılamadığında oyunun geri kalanı çalışmaya devam eder ve skorlar cihazda tutulur. Puan, oyuncunun tarayıcısında hesaplandığı için skor tablosu bir kanıt değil, eğlence amacı taşımaktadır.
+GitHub Pages üzerinde skor saklanamadığı için gerçek oyuncuların skorları ve ziyaretçi sayısı, yazarın web alanında çalışan küçük bir dosya ([`server/api.php`](server/api.php)) aracılığıyla tutulmaktadır. Bu dosyaya ulaşılamasa bile oyun çalışmaya devam eder ve skorlar cihazda saklanır. Puan, oyuncunun tarayıcısında hesaplandığı için skor tablosu yalnızca eğlence amacı taşır.
 
-Ayrı bir skor tablosu kurmak için yeni oyun sayfasının adresini `server/api.php` dosyasının başındaki `ORIGINS` satırına yazınız ve dosyayı PHP 7.2 ya da daha yeni bir sürüm çalıştıran bir web alanına yükleyiniz. Ardından dosyanın adresini `build.py` dosyasının başındaki `API` satırına yazınız ve oyunu yeniden üretiniz. Dosya kendi `data` klasörünü oluşturur ve veritabanı gerektirmez. Adresi tarayıcıda açıldığında çalışıp çalışmadığı görülür. Yanına küçük `server/index.html` dosyası da konabilir. Bu dosya ziyaretçileri oyuna yönlendirdiği için klasör aynı zamanda kısa bir adres olarak kullanılabilir.
+Kendi skor tablonuzu kurmak isterseniz önce `server/api.php` dosyasının başındaki `ORIGINS` satırına oyunun yeni adresini yazınız ve dosyayı PHP 7.2 ya da daha yeni bir sürümün çalıştığı bir web alanına yükleyiniz. Ardından dosyanın adresini `build.py` dosyasının başındaki `API` satırına yazıp oyunu yeniden derleyiniz. Veritabanına gerek yoktur, `data` klasörü ilk açılışta kendiliğinden oluşur. Dosyanın çalışıp çalışmadığını görmek için adresini tarayıcıda açmanız yeterlidir. Aynı klasöre `server/index.html` dosyasını da koyarsanız ziyaretçiler oyuna yönlendirilir, böylece klasörü kısa bir adres olarak da kullanabilirsiniz.
 
 ## Diller
 
-Oyun Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Çince, Rusça, Hintçe ve Japonca oynanabilmektedir. Tarayıcının diliyle açılır. O dil oyunda yoksa İngilizce başlar. Dil her zaman değiştirilebilir ve bağlantıyla da seçilebilir. Bunun için adresin sonuna örneğin `?lang=tr` ya da `?lang=en` yazılır.
+Oyun Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Çince, Rusça, Hintçe ve Japonca oynanabilmektedir. Oyun, tarayıcının diliyle açılır. Bu dil oyunda yoksa İngilizce kullanılır. Dil, giriş ekranından istenildiği zaman değiştirilebilir. Bağlantının sonuna `?lang=tr` ya da `?lang=en` gibi bir ek yazılarak da seçilebilir.
 
 ## Gizlilik ve güvenlik
 
-Oyunda üyelik, reklam, çerez ve üçüncü taraflardan gelen içerik yoktur. Kayıtlı oyunlar tarayıcıda kalır. Sayfa açıldığında, ziyaretlerin sayılabilmesi için tarayıcının saat diliminden ya da dilinden tahmin edilen ülke gönderilir. Skor yalnızca oyuncu Gönder düğmesine dokunduğunda, seçtiği ad, ülke, düzey ve karakterle birlikte gönderilir. IP adresleri saklanmaz. Kötüye kullanımı sınırlamak için adresten türetilen, geri çevrilemeyen ve her gün değişen bir işaret tutulur. Bu işaret, ertesi günün ilk isteğiyle birlikte silinmektedir.
+Oyunda üyelik, reklam, çerez ve üçüncü taraf içeriği yoktur. Kayıtlı oyunlar yalnızca oyuncunun tarayıcısında saklanır. Sayfa açıldığında, ziyaretlerin sayılabilmesi için tarayıcının saat diliminden ya da dilinden tahmin edilen ülke bilgisi gönderilmektedir. Skor ise yalnızca oyuncu Gönder düğmesine bastığında, seçilen ad, ülke, düzey ve karakter bilgisiyle birlikte gönderilir. IP adresleri saklanmaz. Kötüye kullanımı önlemek amacıyla adresten geri çevrilemeyen bir kod üretilir. Bu kod her gün değişir ve ertesi gün gelen ilk istekle birlikte silinir.
 
-Sayfadaki içerik güvenlik politikası (Content Security Policy), yalnızca oyunun kendi kodunun çalışmasına ve yalnızca skorların tutulduğu siteyle bağlantı kurulmasına izin verir. Skor dosyası, `ORIGINS` satırındaki sayfalar dışında hiçbir sayfadan kayıt kabul etmez. Gelen her değeri denetler, isimlerdeki kod işaretlerini temizler, her oturumu imzalar ve istek sayısını sınırlar. Verilerin tutulduğu klasör dışarıdan açılamaz. Oyunun tek dosyalık sürümü ise hiçbir yere veri göndermez. Güvenlikle ilgili sorunlar [utkukose@gmail.com](mailto:utkukose@gmail.com) adresine bildirilebilir.
+Sayfadaki içerik güvenlik politikası (Content Security Policy) sayesinde yalnızca oyunun kendi kodu çalışır ve yalnızca skorların tutulduğu siteyle bağlantı kurulur. `ORIGINS` satırında yer almayan sayfalardan gelen kayıtlar reddedilir. Gelen bütün değerler denetlenir, isimlerdeki zararlı olabilecek işaretler temizlenir, oturumlar imzalanır ve istek sayısı sınırlanır. Verilerin bulunduğu klasöre dışarıdan erişilemez. Oyunun tek dosyalık sürümünden ise hiçbir yere veri gönderilmez. Güvenlikle ilgili bir sorun fark ederseniz [utkukose@gmail.com](mailto:utkukose@gmail.com) adresine yazabilirsiniz.
 
-## Oyunun üretilmesi
+## Oyunun derlenmesi
 
-Sayfa, herhangi bir çatı kullanılmadan yalın JavaScript ile yazılmıştır. Karakterler, binalar, simgeler, sesler ve müzik kod tarafından üretilmektedir. `build.py`, kaynak kodu, metinleri, yazı tiplerini ve bayrakları tek bir HTML sayfasında birleştirir.
+Oyun, herhangi bir çatı (framework) kullanılmadan doğrudan JavaScript ile yazılmıştır. Karakterler, binalar, simgeler, sesler ve müzik kodla üretilmektedir. Kaynak kod, metinler, yazı tipleri ve bayraklar `build.py` dosyasıyla tek bir HTML sayfasında birleştirilir.
 
 ```bash
 git clone https://github.com/utkukose/research-before-the-new-year.git
@@ -248,27 +248,27 @@ pip install pillow fonttools brotli
 python3 build.py
 ```
 
-Ayrıca Node.js 18 ya da daha yeni bir sürüm gerekir. Komut, GitHub Pages için `index.html` dosyasını, internetsiz de çalışan tek bir HTML dosyasını ve PHP çalıştıran bir web alanı için hazır bir klasörü üretir. Son ikisi `dist` klasörüne yazılır. Klasörlerin açıklamaları İngilizce bölümdeki depo yapısında yer almaktadır.
+Bu işlem için Node.js 18 ya da daha yeni bir sürüm de gereklidir. Komut çalıştırıldığında GitHub Pages için `index.html` dosyası, internetsiz de açılabilen tek bir HTML dosyası ve PHP destekli bir web alanına yüklenebilecek bir klasör oluşur. Son ikisi `dist` klasöründe yer alır. Depodaki klasörlerin açıklamaları İngilizce bölümde verilmiştir.
 
 ## Atıf
 
-Oyunu kullanırsanız lütfen aşağıdaki biçimde atıf yapınız.
+Oyunu çalışmalarınızda kullanırsanız aşağıdaki biçimde atıf yapabilirsiniz.
 
 > Kose, U. (2026). *Research Before the New Year: A pixel RPG about finishing the research and still reaching the countdown* [Tarayıcı oyunu]. GitHub. https://github.com/utkukose/research-before-the-new-year
 
-[CITATION.cff](CITATION.cff) dosyası aynı bilgiyi makinelerin okuyabileceği biçimde vermektedir.
+Aynı bilgi, yazılımların okuyabileceği biçimde [CITATION.cff](CITATION.cff) dosyasında da yer almaktadır.
 
 ## Lisans
 
-Oyunun kodu [MIT Lisansı](LICENSE) ile, metinleri, görselleri ve diğer içeriği [Creative Commons Atıf 4.0 Uluslararası Lisansı](LICENSE-CONTENT) ile yayımlanmaktadır. Jersey 10, Handjet ve Fusion Pixel yazı tipleri SIL Open Font License 1.1 ile kullanılmaktadır. Bayraklar famfamfam simge setinden alınmıştır ve kamu malıdır. Lisans dosyaları `vendor` klasöründedir. Geri sayımdan sonra çalan ezgi, geleneksel Auld Lang Syne ezgisidir.
+Oyunun kodu [MIT Lisansı](LICENSE) ile, metinleri, görselleri ve diğer içerikleri ise [Creative Commons Atıf 4.0 Uluslararası Lisansı](LICENSE-CONTENT) ile paylaşılmaktadır. Jersey 10, Handjet ve Fusion Pixel yazı tipleri SIL Open Font License 1.1 kapsamında kullanılmıştır. Bayraklar, kamu malı olan famfamfam simge setinden alınmıştır. Lisans dosyaları `vendor` klasöründe yer almaktadır. Geri sayımdan sonra çalan ezgi, geleneksel Auld Lang Syne ezgisidir.
 
 ## İnsan-yapay zekâ işbirliği
 
-Bu oyun insan-yapay zekâ işbirliğiyle geliştirilmiştir. İnsan entelektüel birikimi ve uzmanlığı, oyunun temel çıkış noktasıdır. Yazar, geliştirmenin her aşamasını yönlendirmekte ve denetlemektedir. Oyunun nihai hâli, yazarın incelemesi ve onayından sonra sunulmaktadır.
+Bu oyun, insan-yapay zekâ işbirliğiyle geliştirilmiştir. Oyunun temel çıkış noktası, insan entelektüel birikimi ve uzmanlığıdır. Yazar, geliştirme sürecinin her aşamasını yönlendirmekte ve denetlemektedir. Oyunun nihai hâli, yazarın incelemesi ve onayının ardından sunulmaktadır.
 
 ## Teşekkür
 
-Bir paragraf daha yazılırken yemeği bekleten herkese ve oyunda kendilerini canlandıran Gamze, Oscar ve Minnoş'a teşekkür edilmektedir. Jersey 10, Handjet ve Fusion Pixel yazı tiplerinin tasarımcılarına ve bayrak simgeleri için Mark James'e de teşekkür edilmektedir.
+Bir paragraf daha yazılırken sofrada sabırla bekleyen herkese ve oyunda kendilerini canlandıran Gamze'ye, Oscar'a ve Minnoş'a içten teşekkürler. Jersey 10, Handjet ve Fusion Pixel yazı tiplerini tasarlayanlara ve bayrak simgeleri için Mark James'e de teşekkür ederiz.
 
 [Sayfanın başına dönünüz](#research-before-the-new-year)
 
