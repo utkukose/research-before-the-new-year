@@ -68,7 +68,7 @@ This page does not give away how the game is solved, and neither does the guide 
 
 <p align="center">
 <img src="docs/images/campus.png" width="410" alt="Riding a bicycle on the snowy campus">
-<img src="docs/images/lake.png" width="410" alt="Standing on the pier of the frozen lake at sunset">
+<img src="docs/images/lake.png" width="410" alt="Gamze and Oscar on the shore of the frozen lake">
 </p>
 
 ## Playing the game
@@ -194,7 +194,7 @@ Bu sayfa da oyunun içindeki rehber de oyunun nasıl çözüleceğini söylemez.
 
 <p align="center">
 <img src="docs/images/campus-tr.png" width="410" alt="Karlı kampüste bisiklet sürüşü">
-<img src="docs/images/lake-tr.png" width="410" alt="Gün batımında donmuş gölün iskelesi">
+<img src="docs/images/lake-tr.png" width="410" alt="Donmuş gölün kıyısında Gamze ile Oscar">
 </p>
 
 ## Oyunun oynanışı
